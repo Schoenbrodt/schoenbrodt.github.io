@@ -203,8 +203,8 @@ sections:
                 <span class="cv-meta">Vorlesung · Universität Salzburg</span>
               </li>
               <li>
-                <span class="cv-title">Seminar Fachdidaktisches Projekt: Aktuelle Themen der Didaktik der Mathematik</span>
-                <span class="cv-meta">Universität Salzburg</span>
+                <span class="cv-title">Fachdidaktisches Projekt: Aktuelle Themen der Didaktik der Mathematik</span>
+                <span class="cv-meta">Seminar · Universität Salzburg</span>
               </li>
             </ul>
           </div>
