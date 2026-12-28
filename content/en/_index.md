@@ -267,7 +267,7 @@ sections:
               </ul>
               <h3>2024</h3>
               <ul>
-               <li><b>AI Education in  Mathematics Education,</b> Workshop on the 35th Swiss Day of Mathematics and Teaching 2024, Zürich, Switzerland, September 2024</li>
+               <li><b>AI Education in  Mathematics Education,</b> Workshop on the 34th Swiss Day of Mathematics and Teaching 2024, Zürich, Switzerland, September 2024</li>
                <li><b>AI as a Topic in Mathematics Teaching,</b> Workshop at the ISTRON Teachers Day 2024, Frankfurt, Germany, September 2024</li>
                <li><b>AI Education in  Mathematics Education,</b> Talk and Workshop on the Austrian Day of Mathematics Education 2024, Linz, Austria, September 2024</li>
                <li><b>Education with and about AI in the classroom,</b> Two Workshops on the Day of Digital Teaching, Salzburg, Austria, June 2024</li>
