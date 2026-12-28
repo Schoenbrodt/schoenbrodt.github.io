@@ -181,67 +181,228 @@ sections:
         title: Lehre
         subtitle: Lehrveranstaltungen und betreute Abschlussarbeiten
         text: |
-            <h2>Universitäre Lehre</h2>
-              <h3>WiSe 26/27</h3>
-              <ul>
-              <li>Übung mit Vorlesung <i>Einführung in die Mathematikdidaktik</i>, Universität Salzburg</li>
-              <li><i>Fachdidaktisches Seminar</i>, Universität Salzburg</li>
+          <h2>Universitäre Lehre</h2>
+          <div class="cv-row">
+            <div class="cv-when">WiSe 26/27</div>
+            <ul class="cv-list">
+              <li>
+                <span class="cv-title">Einführung in die Mathematikdidaktik</span>
+                <span class="cv-meta">Übung mit Vorlesung · Universität Salzburg</span>
+              </li>
+              <li>
+                <span class="cv-title">Fachdidaktisches Seminar</span>
+                <span class="cv-meta">Universität Salzburg</span>
+              </li>
+            </ul>
+          </div>
+          <div class="cv-row">
+            <div class="cv-when">SoSe 25</div>
+            <ul class="cv-list">
+              <li>
+                <span class="cv-title">Einführung in die Mathematikdidaktik I</span>
+                <span class="cv-meta">Vorlesung · Universität Salzburg</span>
+              </li>
+              <li>
+                <span class="cv-title">Seminar Fachdidaktisches Projekt: Aktuelle Themen der Didaktik der Mathematik</span>
+                <span class="cv-meta">Universität Salzburg</span>
+              </li>
+            </ul>
+          </div>
+          <div class="cv-row">
+            <div class="cv-when">WiSe 24/25</div>
+            <ul class="cv-list">
+              <li>
+                <span class="cv-title">Einführung in die Mathematikdidaktik II</span>
+                <span class="cv-meta">Vorlesung · Universität Salzburg</span>
+              </li>
+              <li>
+                <span class="cv-title">Fachdidaktisches Seminar</span>
+                <span class="cv-meta">Universität Salzburg</span>
+              </li>
+            </ul>
+          </div>
+          <details class="cv-more">
+            <summary>Frühere Lehrveranstaltungen (2014–2024)</summary>
+            <div class="cv-row">
+              <div class="cv-when">SoSe 24</div>
+              <ul class="cv-list">
+                <li>
+                  <span class="cv-title">Einführung in die Mathematikdidaktik I</span>
+                  <span class="cv-meta">Vorlesung · Universität Salzburg</span>
+                </li>
+                <li>
+                  <span class="cv-title">Einführung in die Mathematikdidaktik II</span>
+                  <span class="cv-meta">Vorlesung · Universität Salzburg</span>
+                </li>
+                <li>
+                  <span class="cv-title">Seminar zur Masterarbeit für Lehramt Mathematik</span>
+                  <span class="cv-meta">Universität Salzburg</span>
+                </li>
               </ul>
-              <h3>SoSe 25</h3>
-              <ul>
-              <li>Vorlesung <i>Einführung in die Mathematikdidaktik I</i>, Universität Salzburg</li>
-              <li><i>Seminar Fachdidaktisches Projekt: Aktuelle Themen der Didaktik der Mathematik</i>, Universität Salzburg</li>
+            </div>
+            <div class="cv-row">
+              <div class="cv-when">WiSe 23/24</div>
+              <ul class="cv-list">
+                <li>
+                  <span class="cv-title">Seminar zur Masterarbeit für Lehramt Mathematik</span>
+                  <span class="cv-meta">Universität Salzburg</span>
+                </li>
+                <li>
+                  <span class="cv-title">Fachdidaktisches Seminar</span>
+                  <span class="cv-meta">Universität Salzburg</span>
+                </li>
               </ul>
-              <h3>WiSe 24/25</h3>
-              <ul>
-              <li>Vorlesung <i>Einführung in die Mathematikdidaktik II</i>, Universität Salzburg</li>
-              <li><i>Fachdidaktisches Seminar</i>, Universität Salzburg</li>
+            </div>
+            <div class="cv-row">
+              <div class="cv-when">SoSe 23</div>
+              <ul class="cv-list">
+                <li>
+                  <span class="cv-title">Grundlagen Künstlicher Intelligenz und ihre Anwendung in allen Schulfächern</span>
+                  <span class="cv-meta">Blockseminar · KIT</span>
+                </li>
+                <li>
+                  <span class="cv-title">Datenanalyse und Big Data</span>
+                  <span class="cv-meta">Blockseminar · Hochschule Biberach</span>
+                </li>
               </ul>
-              <h3>SoSe 24</h3>
-              <ul>
-              <li>Vorlesung <i>Einführung in die Mathematikdidaktik I</i>, Universität Salzburg</li>
-              <li>Vorlesung <i>Einführung in die Mathematikdidaktik II</i>, Universität Salzburg</li>
-              <li><i>Seminar zur Masterarbeit für Lehramt Mathematik</i>, Universität Salzburg</li>
+            </div>
+            <div class="cv-row">
+              <div class="cv-when">WiSe 22/23</div>
+              <ul class="cv-list">
+                <li>
+                  <span class="cv-title">Grundlagen Künstlicher Intelligenz und ihre Anwendung in allen Schulfächern</span>
+                  <span class="cv-meta">Blockseminar · Universität Konstanz</span>
+                </li>
+                <li>
+                  <span class="cv-title">Digitalbasierte Lernkontexte des Mathematikunterrichts</span>
+                  <span class="cv-meta">Seminar · KIT</span>
+                </li>
               </ul>
-              <h3>WiSe 23/24</h3>
-              <ul>
-              <li><i>Seminar zur Masterarbeit für Lehramt Mathematik</i>, Universität Salzburg</li>
-              <li><i>Fachdidaktisches Seminar</i>, Universität Salzburg</li>
+            </div>
+            <div class="cv-row">
+              <div class="cv-when">WiSe 21/22</div>
+              <ul class="cv-list">
+                <li>
+                  <span class="cv-title">Grundlagen Künstlicher Intelligenz und ihre Anwendung in allen Schulfächern</span>
+                  <span class="cv-meta">Blockseminar · Universität Konstanz</span>
+                </li>
               </ul>
-              <h3>SoSe 23</h3>
-              <ul> 
-              <li>Blockseminar <i>Grundlagen Künstlicher Intelligenz und ihre Anwendung in allen Schulfächern</i>, KIT</li>
-              <li>Blockseminar <i>Datenanalyse und Big Data</i>, Hochschule Biberach </li>
+            </div>
+            <div class="cv-row">
+              <div class="cv-when">WiSe 19/20, SoSe 20, WiSe 20/21</div>
+              <ul class="cv-list">
+                <li>
+                  <span class="cv-title">Individuelles Fachdidaktikprojekt</span>
+                  <span class="cv-meta">Seminar · KIT</span>
+                </li>
               </ul>
-               <h3>WiSe 22/23</h3>
-               <ul> <li>Blockseminar <i>Grundlagen Künstlicher Intelligenz und ihre Anwendung in allen Schulfächern</i>, Universität Konstanz</li>
-                <li>Seminar <i>Digitalbasierte Lernkontexte des Mathematikunterrichts</i>, KIT </li>
-               </ul>
-              <details>
-              <summary style="font-size: 1.3em; font-weight: bold; cursor: pointer;">2014–2021</summary>
-               <ul>
-                <li><b>WiSe 21/22</b> Blockseminar <i>Grundlagen Künstlicher Intelligenz und ihre Anwendung in allen Schulfächern</i>, Universität Konstanz</li>
-                <li><b>WiSe 19/20, SoSe 20, WiSe 20/21</b> Seminar <i>Individuelles Fachdidaktikprojekt</i>, KIT</li>
-                 <li><b>SoSe 2018 und SoSe 2019</b> <i>Exkursionswoche zur mathematischen Modellierung (CAMMP week Pro)</i>, Seminar für Studierende im B.Sc./M.Sc. Mathematik, Simulation Science und CES, RWTH Aachen</li>
-                <li><b>WiSe 14/15</b> Tutorin für Höhere Mathematik I, RWTH Aachen</li>      
-               </ul>
-              </details>
-              <h2>Betreute Abschlussarbeiten</h2>
-              <ul>
-              <li>S. U. (laufend). Förderung von Critical Statistical Literacy: Fairness in datengetriebenen Entscheidungssystemen</li>
-              <li>A.F. (laufend). Intelligente Tutorensysteme zur Förderung von mathematischer Modellierungskompetenz, Masterarbeit, Universität Salzburg</li>
-              <li>T.L. (2025). Förderung von Epistemic Agency -- Computational Essays in computergestützten mathematischen Modellierungswochen, Masterarbeit, Universität Salzburg</li>
-              <li>M.P. (2025). KI-Bildung im Mathematikunterricht -- Entwicklung und Erprobung einer Unterrichtseinheit zur k-Nächste-Nachbarn-Klassifikation, Masterarbeit, Universität Salzburg</li>
-              <li>A.E. (2025). Angstfach Mathe -- Ist Mathematikangst an Oberösterreichs Schulen ein reales Problem?, Masterarbeit, Universität Salzburg</li>
-              <li>L.Q. (2025). Klassifizierungsprobleme und maschinelles Lernen in der Sekundarstufe I, Masterarbeit, Universität Salzburg</li>
-              <li>S.D. (2023). Optimierung von Windkraftwerken als Thema interdisziplinärer, computergestützter Modellierungsprojekte, Bachelorarbeit, KIT.  </li>
-               <li>R.M. (2023). Empfehlungssysteme und KI – Entwicklung und Erprobung eines interdisziplinären Lernmoduls zum Thema KI in der Medienbranche, Masterarbeit, KIT.</li>
-               <li>K.H. (2022). Aktivitätserkennung auf dem Smartphone – Entwicklung von Unterrichtsmaterial für computergestützte mathematische Modellierungsprojekte, Masterarbeit, KIT. Ausgezeichnet durch den Lehramtspreis der Konferenz der mathematischen Fachbereiche (KMatHF), s. <a href="https://www.degruyter.com/document/doi/10.1515/dmvm-2024-0050/html">DMV-Bericht</a>
-               </li>
-               <li>L.R. (2021). Empfehlungssysteme basierend auf Nachbarschaftsmethoden – mathematisch-fachliche Diskussion und Entwicklung digitalen Lernmaterials zur Netflix Challenge für Schüler*innen der Sekundarstufe II, Bachelorarbeit, KIT. </li>
-               <li>K.H. (2020).  Entwicklung von Unterrichtsmaterial zum Thema Solarenergie im Rahmen eines interdisziplinären mathematischen Modellierungsprojektes, Bachelorarbeit, KIT.</li>
-               <li>L.S. (2019). Machine Learning - automatische Bilderkennung mit Mathematik?! Ein Lehr-Lern-Modul im Rahmen eines mathematischen Modellierungstages für Schülerinnen und Schüler der Sekundarstufe II, Masterarbeit, RWTH Aachen.</li>
-               </ul>
+            </div>
+            <div class="cv-row">
+              <div class="cv-when">SoSe 2018 und SoSe 2019</div>
+              <ul class="cv-list">
+                <li>
+                  <span class="cv-title">Exkursionswoche zur mathematischen Modellierung (CAMMP week Pro)</span>
+                  <span class="cv-meta">Seminar für Studierende im B.Sc./M.Sc. Mathematik, Simulation Science und CES, RWTH Aachen</span>
+                </li>
+              </ul>
+            </div>
+            <div class="cv-row">
+              <div class="cv-when">WiSe 14/15</div>
+              <ul class="cv-list">
+                <li>
+                  <span class="cv-title">Tutorin für Höhere Mathematik I</span>
+                  <span class="cv-meta">RWTH Aachen</span>
+                </li>
+              </ul>
+            </div>
+          </details>
+          <h2>Betreute Abschlussarbeiten</h2>
+          <div class="cv-row">
+            <div class="cv-when">laufend</div>
+            <ul class="cv-list">
+              <li>
+                <span class="cv-title">Förderung von Critical Statistical Literacy: Fairness in datengetriebenen Entscheidungssystemen</span>
+                <span class="cv-meta">S. U.</span>
+              </li>
+              <li>
+                <span class="cv-title">Intelligente Tutorensysteme zur Förderung von mathematischer Modellierungskompetenz</span>
+                <span class="cv-meta">Masterarbeit, Universität Salzburg · A. F.</span>
+              </li>
+            </ul>
+          </div>
+          <div class="cv-row">
+            <div class="cv-when">2025</div>
+            <ul class="cv-list">
+              <li>
+                <span class="cv-title">Förderung von Epistemic Agency – Computational Essays in computergestützten mathematischen Modellierungswochen</span>
+                <span class="cv-meta">Masterarbeit, Universität Salzburg · T. L.</span>
+              </li>
+              <li>
+                <span class="cv-title">KI-Bildung im Mathematikunterricht – Entwicklung und Erprobung einer Unterrichtseinheit zur k-Nächste-Nachbarn-Klassifikation</span>
+                <span class="cv-meta">Masterarbeit, Universität Salzburg · M. P.</span>
+              </li>
+              <li>
+                <span class="cv-title">Angstfach Mathe – Ist Mathematikangst an Oberösterreichs Schulen ein reales Problem?</span>
+                <span class="cv-meta">Masterarbeit, Universität Salzburg · A. E.</span>
+              </li>
+              <li>
+                <span class="cv-title">Klassifizierungsprobleme und maschinelles Lernen in der Sekundarstufe I</span>
+                <span class="cv-meta">Masterarbeit, Universität Salzburg · L. Q.</span>
+              </li>
+            </ul>
+          </div>
+          <details class="cv-more">
+            <summary>Frühere Abschlussarbeiten (6)</summary>
+            <div class="cv-row">
+              <div class="cv-when">2023</div>
+              <ul class="cv-list">
+                <li>
+                  <span class="cv-title">Optimierung von Windkraftwerken als Thema interdisziplinärer, computergestützter Modellierungsprojekte</span>
+                  <span class="cv-meta">Bachelorarbeit, KIT · S. D.</span>
+                </li>
+                <li>
+                  <span class="cv-title">Empfehlungssysteme und KI – Entwicklung und Erprobung eines interdisziplinären Lernmoduls zum Thema KI in der Medienbranche</span>
+                  <span class="cv-meta">Masterarbeit, KIT · R. M.</span>
+                </li>
+              </ul>
+            </div>
+            <div class="cv-row">
+              <div class="cv-when">2022</div>
+              <ul class="cv-list">
+                <li>
+                  <span class="cv-title">Aktivitätserkennung auf dem Smartphone – Entwicklung von Unterrichtsmaterial für computergestützte mathematische Modellierungsprojekte</span>
+                  <span class="cv-meta">Masterarbeit, KIT. Ausgezeichnet durch den Lehramtspreis der Konferenz der mathematischen Fachbereiche (KMatHF), s. <a href="https://www.degruyter.com/document/doi/10.1515/dmvm-2024-0050/html">DMV-Bericht</a> · K. H.</span>
+                </li>
+              </ul>
+            </div>
+            <div class="cv-row">
+              <div class="cv-when">2021</div>
+              <ul class="cv-list">
+                <li>
+                  <span class="cv-title">Empfehlungssysteme basierend auf Nachbarschaftsmethoden – mathematisch-fachliche Diskussion und Entwicklung digitalen Lernmaterials zur Netflix Challenge für Schüler*innen der Sekundarstufe II</span>
+                  <span class="cv-meta">Bachelorarbeit, KIT · L. R.</span>
+                </li>
+              </ul>
+            </div>
+            <div class="cv-row">
+              <div class="cv-when">2020</div>
+              <ul class="cv-list">
+                <li>
+                  <span class="cv-title">Entwicklung von Unterrichtsmaterial zum Thema Solarenergie im Rahmen eines interdisziplinären mathematischen Modellierungsprojektes</span>
+                  <span class="cv-meta">Bachelorarbeit, KIT · K. H.</span>
+                </li>
+              </ul>
+            </div>
+            <div class="cv-row">
+              <div class="cv-when">2019</div>
+              <ul class="cv-list">
+                <li>
+                  <span class="cv-title">Machine Learning - automatische Bilderkennung mit Mathematik?! Ein Lehr-Lern-Modul im Rahmen eines mathematischen Modellierungstages für Schülerinnen und Schüler der Sekundarstufe II</span>
+                  <span class="cv-meta">Masterarbeit, RWTH Aachen · L. S.</span>
+                </li>
+              </ul>
+            </div>
+          </details>
     design:
       columns: '2'
   - block: markdown # https://wowchemy.com/blocks/markdown/
@@ -251,69 +412,176 @@ sections:
       subtitle: Lehrkräftefortbildungen und Schulprojekte
       text: |
         <h2>Aus- und Fortbildung von Lehrkräften</h2>
-        <h3>2026</h3>
-        <ul>
-          <li><b>Bildung über KI und Data Science im Mathematikunterricht,</b> Workshop an der PH Oberösterreich, Linz, November 2026
-            <details><summary style="cursor: pointer;">Abstract</summary>Der Workshop liefert einen Einblick in die mathematischen Hintergründe von KI-Systemen und Möglichkeiten der Einbindung von KI als Thema in den Mathematikunterricht. Nach einer allgemeinen Einführung werden erprobte Lehr-Lern-Materialien für die Sek. I (ab Schulstufe 8) und II vorgestellt. In verschiedenen Praxisphasen werden die Materialien erkundet und Konzepte für die unterrichtliche Umsetzung erarbeitet.</details>
-          </li>
-        </ul>
-        <h3>2025</h3> 
-        <ul>
-          <li><b>KI als Thema für den Mathematikunterricht</b>, Organisation des Lehrerfortbildungsprogramms am Tag des Mathe-Cups inkl. Vortrag, Salzburg, April 2025</li>
-          <li><b>Bildung über KI im Mathematikunterricht,</b> zwei eintägige Fortbildungen auf Einladung der Deutschschweizerischen Mathematikkommission und der ETH, Zürich, März 2025</li>
-          <li><b>Mit Mathematik zu einem allgemeinbildenden Verständnis von Künstlicher Intelligenz,</b>  Vortrag auf dem Tag der Mathematik für Lehrkräfte in Schwaben, Universität Augsburg, März 2025</li>
-        </ul>
-        <h3>2024</h3> 
-        <ul>
-          <li><b>KI-Bildung im Mathematikunterricht,</b> eingeladener Workshop auf dem <a href="https://math.ch/TMU2024/">34. Schweizerischen Tag über Mathematik und Unterricht 2024</a>, Zürich, September 2024</li>
-          <li><b>KI als Thema im Mathematikunterricht,</b>  Workshop auf dem ISTRON-Lehrertag 2024, Frankfurt, September 2024</li>
-          <li><b>KI-Bildung im Mathematikunterricht,</b> eingeladener Vortrag und Workshop auf dem Tag des Mathematikunterrichts 2024, Linz, September 2024</li>
-          <li><b>Bildung mit und über KI im Unterricht,</b> zwei Workshops auf dem Tag des Digitalen Lernens, Salzburg, Juni 2024</li>
-          <li><b>Opening the Blackbox - Ein allgemeinverständlicher Einblick in die Grundlagen der KI für alle Schulfächer,</b> Workshop für die BHAK /BHAS 1, Salzburg, Mai 2024</li>
-        </ul>
-              <h3>2023</h3> 
-               <ul>
-               <li><b>Moderne Anwendungen der Mathematik computergestützt erarbeiten,</b> Workshop auf dem Lehrkräftetag der ISTRON-Herbsttagung, Wien, September 2023</li>
-               <li><b>Opening the Blackbox - Ein allgemeinverständlicher Einblick in die Grundlagen der KI für alle Schulfächer,</b> eingeladener Vortrag im Rahmen der Fortbildungsreihe Chancen & Risiken der digitalen Transformation von ZSL und ZLB, Karlsruhe, Juni 2023</li>
-               <li><b>Mathematische Modellierung und Data Science,</b> (mehrtägige) Fortbildung für teilnehmende Lehrkräfte der CAMMP week, Belgien, Juni 2023 </li>
-               <li><b>Moderne Anwendungen computergestützt erarbeiten,</b> Workshop auf der Digitale Mathematische Werkzeuge-Tagung, Karlsruhe, März 2023</li>
-               </ul>
-              <body>
-          <details>
-              <summary style="font-size: 1.3em; font-weight: bold; cursor: pointer;">2018–2022</summary>
-                <ul>
-               <li><b>Grundlagen der KI und ihre Anwendung in allen Schulfächern,</b> Justus-Liebig-Universität Gießen, eingeladener Workshop (6-stündig) für (angehende) Lehrkräfte, online, November 2022</li>
-               <li><b>Digitales Lernmaterial zu KI und Data Science für den Mathematikunterricht,</b> Workshop auf dem Lehrkräftetag der ISTRON-Herbsttagung, Karlsruhe, November 2022</li>
-               <li><b>Chancen für Machine Learning im Mathematikunterricht,</b>  Lehrerfortbildung auf Einladung des Referats für Bildung und Sport der Landeshauptstadt München, München, September 2022</li>
-               <li>Eingeladener Workshop für Lehramtsstudierende im Seminar Anwendungsorientierter Mathematikunterricht, TU Darmstadt, online, Juni 2021</li>
-               <li><b>Material für computergestützte Solarenergieforschung mit Schüler/innen,</b> Lehrerfortbildung im Rahmen des MINT-Kongress, online, November 2020 </li>
-               <li>Workshop für Lehramtsstudierende im Seminar Digitale Werkzeuge für den Mathematikunterricht, KIT, online, Juli 2020</li>
-               <li>Eingeladener Workshop für Lehramtsstudierende im Seminar Anwendung und Modellierung, RWTH Aachen, online, Juni 2020</li>
-                <li>Eingeladener Workshop für Lehramtsstudierende im Seminar Anwendung und Modellierung, RWTH Aachen, Aachen, November 2019</li>
-               <li><b>Solarenergieforschung mit Schüler/innen im Rahmen eines computergestützten Projekttages (Sek I/II),</b> Vortrag auf dem Lehrkräftetag der ISTRON-Herbsttagung, Berlin, September 2019</li>
-               <li><b>Chancen für Machine Learning im Mathematikunterricht (Sek. II),</b> Vortrag auf dem Lehrkräftetag der ISTRON-Herbsttagung, Würzburg, Oktober 2018  </li>
-               </ul>
-          </details>
-              </body>
-              </html>
-               <h2>Schulprojekte (Auswahl)</h2>
-               <ul>
-               <li><b>09-12/2022:</b> Gestaltung und Durchführung des Projektkurses <a href="https://www.scc.kit.edu/forschung/16168.php">Mädels machen MI(NT) - Mit Mathe und KI reale Probleme lösen</a>, Karlsruhe</li>
-               <li><b>SoSe 21:</b> Gestaltung und Durchführung des <a href="https://www.scc.kit.edu/forschung/14727.php">Schnupperkurses Mathematik des KIT</a> </li>
-              <li><b>Seit 2020:</b> Gestaltung und Durchführung von Workshops zu KI im Rahmen von <a href="https://ki-macht-schule.de/">KI macht Schule</a>, Deutschland und Österreich</li>
-               <li><b>10/2019:</b> Gestaltung und Durchführung von mathematischen Modellierungstagen an der Autonomous University of Baja California, Tijuana, Mexiko</li>
-               <li><b>2019-2023:</b> Organisation und Betreuung von mathematischen Modellierungswochen für Schüler:innen (<a href="https://www.cammp.online/21.php">CAMMP week</a>)</li> 
-               <li><b>Seit 2015:</b> Organisation, Gestaltung und Betreuung zahlreicher mathematischer Modellierungstage für Schüler:innen (<a href="https://www.cammp.online/116.php">CAMMP day</a>, Aachen, Karlsruhe und Salzburg)</li>  
-               <li><b>2017:</b> Vertretungslehrkraft am Einhard-Gymnasium Aachen</li>
-               </ul>
-               <div style="display: flex; justify-content: center; gap: 30px; margin-bottom: 20px;">
-                <a href="https://www.cammp.online/" style="width: 45%; text-align: center;">
-                    <img src="/images/cammp.png" alt="CAMMP logo" style="max-width: 100%; height: auto;">
-                </a>
-                <a href="https://ki-macht-schule.de/" style="width: 45%; text-align: center;">
-                    <img src="/images/kims2.svg" alt="KImS Logo" style="max-width: 90%; height: auto;">
-                </a>
-                </div>
+        <div class="cv-row">
+          <div class="cv-when">2026</div>
+          <ul class="cv-list">
+            <li>
+              <span class="cv-title">Bildung über KI und Data Science im Mathematikunterricht</span>
+              <span class="cv-meta">Workshop an der PH Oberösterreich, Linz, November 2026</span>
+              <details class="cv-abs"><summary style="cursor: pointer;">Abstract</summary>Der Workshop liefert einen Einblick in die mathematischen Hintergründe von KI-Systemen und Möglichkeiten der Einbindung von KI als Thema in den Mathematikunterricht. Nach einer allgemeinen Einführung werden erprobte Lehr-Lern-Materialien für die Sek. I (ab Schulstufe 8) und II vorgestellt. In verschiedenen Praxisphasen werden die Materialien erkundet und Konzepte für die unterrichtliche Umsetzung erarbeitet.</details>
+            </li>
+          </ul>
+        </div>
+        <div class="cv-row">
+          <div class="cv-when">2025</div>
+          <ul class="cv-list">
+            <li>
+              <span class="cv-title">KI als Thema für den Mathematikunterricht</span>
+              <span class="cv-meta">Organisation des Lehrerfortbildungsprogramms am Tag des Mathe-Cups inkl. Vortrag, Salzburg, April 2025</span>
+            </li>
+            <li>
+              <span class="cv-title">Bildung über KI im Mathematikunterricht</span>
+              <span class="cv-meta">Zwei eintägige Fortbildungen auf Einladung der Deutschschweizerischen Mathematikkommission und der ETH, Zürich, März 2025</span>
+            </li>
+            <li>
+              <span class="cv-title">Mit Mathematik zu einem allgemeinbildenden Verständnis von Künstlicher Intelligenz</span>
+              <span class="cv-meta">Vortrag auf dem Tag der Mathematik für Lehrkräfte in Schwaben, Universität Augsburg, März 2025</span>
+            </li>
+          </ul>
+        </div>
+        <details class="cv-more">
+          <summary>Fortbildungen 2018–2024 (19)</summary>
+          <div class="cv-row">
+            <div class="cv-when">2024</div>
+            <ul class="cv-list">
+              <li>
+                <span class="cv-title">KI-Bildung im Mathematikunterricht</span>
+                <span class="cv-meta">Eingeladener Workshop auf dem <a href="https://math.ch/TMU2024/">34. Schweizerischen Tag über Mathematik und Unterricht 2024</a>, Zürich, September 2024</span>
+              </li>
+              <li>
+                <span class="cv-title">KI als Thema im Mathematikunterricht</span>
+                <span class="cv-meta">Workshop auf dem ISTRON-Lehrertag 2024, Frankfurt, September 2024</span>
+              </li>
+              <li>
+                <span class="cv-title">KI-Bildung im Mathematikunterricht</span>
+                <span class="cv-meta">Eingeladener Vortrag und Workshop auf dem Tag des Mathematikunterrichts 2024, Linz, September 2024</span>
+              </li>
+              <li>
+                <span class="cv-title">Bildung mit und über KI im Unterricht</span>
+                <span class="cv-meta">Zwei Workshops auf dem Tag des Digitalen Lernens, Salzburg, Juni 2024</span>
+              </li>
+              <li>
+                <span class="cv-title">Opening the Blackbox - Ein allgemeinverständlicher Einblick in die Grundlagen der KI für alle Schulfächer</span>
+                <span class="cv-meta">Workshop für die BHAK /BHAS 1, Salzburg, Mai 2024</span>
+              </li>
+            </ul>
+          </div>
+          <div class="cv-row">
+            <div class="cv-when">2023</div>
+            <ul class="cv-list">
+              <li>
+                <span class="cv-title">Moderne Anwendungen der Mathematik computergestützt erarbeiten</span>
+                <span class="cv-meta">Workshop auf dem Lehrkräftetag der ISTRON-Herbsttagung, Wien, September 2023</span>
+              </li>
+              <li>
+                <span class="cv-title">Opening the Blackbox - Ein allgemeinverständlicher Einblick in die Grundlagen der KI für alle Schulfächer</span>
+                <span class="cv-meta">Eingeladener Vortrag im Rahmen der Fortbildungsreihe Chancen &amp; Risiken der digitalen Transformation von ZSL und ZLB, Karlsruhe, Juni 2023</span>
+              </li>
+              <li>
+                <span class="cv-title">Mathematische Modellierung und Data Science</span>
+                <span class="cv-meta">(mehrtägige) Fortbildung für teilnehmende Lehrkräfte der CAMMP week, Belgien, Juni 2023</span>
+              </li>
+              <li>
+                <span class="cv-title">Moderne Anwendungen computergestützt erarbeiten</span>
+                <span class="cv-meta">Workshop auf der Digitale Mathematische Werkzeuge-Tagung, Karlsruhe, März 2023</span>
+              </li>
+            </ul>
+          </div>
+          <div class="cv-row">
+            <div class="cv-when">2018–2022</div>
+            <ul class="cv-list">
+              <li>
+                <span class="cv-title">Grundlagen der KI und ihre Anwendung in allen Schulfächern</span>
+                <span class="cv-meta">Justus-Liebig-Universität Gießen, eingeladener Workshop (6-stündig) für (angehende) Lehrkräfte, online, November 2022</span>
+              </li>
+              <li>
+                <span class="cv-title">Digitales Lernmaterial zu KI und Data Science für den Mathematikunterricht</span>
+                <span class="cv-meta">Workshop auf dem Lehrkräftetag der ISTRON-Herbsttagung, Karlsruhe, November 2022</span>
+              </li>
+              <li>
+                <span class="cv-title">Chancen für Machine Learning im Mathematikunterricht</span>
+                <span class="cv-meta">Lehrerfortbildung auf Einladung des Referats für Bildung und Sport der Landeshauptstadt München, München, September 2022</span>
+              </li>
+              <li>
+                <span class="cv-title">Eingeladener Workshop für Lehramtsstudierende im Seminar Anwendungsorientierter Mathematikunterricht</span>
+                <span class="cv-meta">TU Darmstadt, online, Juni 2021</span>
+              </li>
+              <li>
+                <span class="cv-title">Material für computergestützte Solarenergieforschung mit Schüler/innen</span>
+                <span class="cv-meta">Lehrerfortbildung im Rahmen des MINT-Kongress, online, November 2020</span>
+              </li>
+              <li>
+                <span class="cv-title">Workshop für Lehramtsstudierende im Seminar Digitale Werkzeuge für den Mathematikunterricht</span>
+                <span class="cv-meta">KIT, online, Juli 2020</span>
+              </li>
+              <li>
+                <span class="cv-title">Eingeladener Workshop für Lehramtsstudierende im Seminar Anwendung und Modellierung</span>
+                <span class="cv-meta">RWTH Aachen, online, Juni 2020</span>
+              </li>
+              <li>
+                <span class="cv-title">Eingeladener Workshop für Lehramtsstudierende im Seminar Anwendung und Modellierung</span>
+                <span class="cv-meta">RWTH Aachen, Aachen, November 2019</span>
+              </li>
+              <li>
+                <span class="cv-title">Solarenergieforschung mit Schüler/innen im Rahmen eines computergestützten Projekttages (Sek I/II)</span>
+                <span class="cv-meta">Vortrag auf dem Lehrkräftetag der ISTRON-Herbsttagung, Berlin, September 2019</span>
+              </li>
+              <li>
+                <span class="cv-title">Chancen für Machine Learning im Mathematikunterricht (Sek. II)</span>
+                <span class="cv-meta">Vortrag auf dem Lehrkräftetag der ISTRON-Herbsttagung, Würzburg, Oktober 2018</span>
+              </li>
+            </ul>
+          </div>
+        </details>
+        <h2>Schulprojekte (Auswahl)</h2>
+        <div class="cv-row">
+          <div class="cv-when">Seit 2020</div>
+          <ul class="cv-list">
+            <li>Gestaltung und Durchführung von Workshops zu KI im Rahmen von <a href="https://ki-macht-schule.de/">KI macht Schule</a>, Deutschland und Österreich</li>
+          </ul>
+        </div>
+        <div class="cv-row">
+          <div class="cv-when">Seit 2015</div>
+          <ul class="cv-list">
+            <li>Organisation, Gestaltung und Betreuung zahlreicher mathematischer Modellierungstage für Schüler:innen (<a href="https://www.cammp.online/116.php">CAMMP day</a>, Aachen, Karlsruhe und Salzburg)</li>
+          </ul>
+        </div>
+        <details class="cv-more">
+          <summary>Weitere Projekte (5)</summary>
+          <div class="cv-row">
+            <div class="cv-when">09-12/2022</div>
+            <ul class="cv-list">
+              <li>Gestaltung und Durchführung des Projektkurses <a href="https://www.scc.kit.edu/forschung/16168.php">Mädels machen MI(NT) - Mit Mathe und KI reale Probleme lösen</a>, Karlsruhe</li>
+            </ul>
+          </div>
+          <div class="cv-row">
+            <div class="cv-when">SoSe 21</div>
+            <ul class="cv-list">
+              <li>Gestaltung und Durchführung des <a href="https://www.scc.kit.edu/forschung/14727.php">Schnupperkurses Mathematik des KIT</a></li>
+            </ul>
+          </div>
+          <div class="cv-row">
+            <div class="cv-when">10/2019</div>
+            <ul class="cv-list">
+              <li>Gestaltung und Durchführung von mathematischen Modellierungstagen an der Autonomous University of Baja California, Tijuana, Mexiko</li>
+            </ul>
+          </div>
+          <div class="cv-row">
+            <div class="cv-when">2019-2023</div>
+            <ul class="cv-list">
+              <li>Organisation und Betreuung von mathematischen Modellierungswochen für Schüler:innen (<a href="https://www.cammp.online/21.php">CAMMP week</a>)</li>
+            </ul>
+          </div>
+          <div class="cv-row">
+            <div class="cv-when">2017</div>
+            <ul class="cv-list">
+              <li>Vertretungslehrkraft am Einhard-Gymnasium Aachen</li>
+            </ul>
+          </div>
+        </details>
+        <div class="cv-logos">
+          <div style="display: flex; justify-content: center; gap: 30px; margin-bottom: 20px;"><a href="https://www.cammp.online/" style="width: 45%; text-align: center;"><img alt="CAMMP logo" src="/images/cammp.png" style="max-width: 100%; height: auto;"/></a><a href="https://ki-macht-schule.de/" style="width: 45%; text-align: center;"><img alt="KImS Logo" src="/images/kims2.svg" style="max-width: 90%; height: auto;"/></a></div>
+        </div>
     design:
       columns: '2'
 ---

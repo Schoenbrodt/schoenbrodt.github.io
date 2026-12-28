@@ -179,70 +179,228 @@ sections:
         title: Teaching
         subtitle: Courses and supervised students
         text: |
-              <h2>University Teaching</h2>
-              <h3>Winter Semester 2026/27</h3>
-              <ul>
-              <li>Lecture with exercises <i>Introduction to didactics for mathematics</i>, Salzburg University</li>
-              <li><i>Didactics seminar</i>, Salzburg University</li>
+          <h2>University Teaching</h2>
+          <div class="cv-row">
+            <div class="cv-when">Winter 2026/27</div>
+            <ul class="cv-list">
+              <li>
+                <span class="cv-title">Introduction to didactics for mathematics</span>
+                <span class="cv-meta">Lecture with exercises · Salzburg University</span>
+              </li>
+              <li>
+                <span class="cv-title">Didactics seminar</span>
+                <span class="cv-meta">Salzburg University</span>
+              </li>
+            </ul>
+          </div>
+          <div class="cv-row">
+            <div class="cv-when">Summer 2025</div>
+            <ul class="cv-list">
+              <li>
+                <span class="cv-title">Introduction to didactics for mathematics I</span>
+                <span class="cv-meta">Lecture · Salzburg University</span>
+              </li>
+              <li>
+                <span class="cv-title">Subject-Specific Didactics Project – Current Topics in Mathematics Education</span>
+                <span class="cv-meta">Seminar · Salzburg University</span>
+              </li>
+            </ul>
+          </div>
+          <div class="cv-row">
+            <div class="cv-when">Winter 2024/25</div>
+            <ul class="cv-list">
+              <li>
+                <span class="cv-title">Introduction to didactics for mathematics II</span>
+                <span class="cv-meta">Lecture · Salzburg University</span>
+              </li>
+              <li>
+                <span class="cv-title">Didactics seminar</span>
+                <span class="cv-meta">Salzburg University</span>
+              </li>
+            </ul>
+          </div>
+          <details class="cv-more">
+            <summary>Earlier courses (2014–2024)</summary>
+            <div class="cv-row">
+              <div class="cv-when">Summer 2024</div>
+              <ul class="cv-list">
+                <li>
+                  <span class="cv-title">Introduction to didactics for mathematics I</span>
+                  <span class="cv-meta">Lecture · Salzburg University</span>
+                </li>
+                <li>
+                  <span class="cv-title">Introduction to didactics for mathematics II</span>
+                  <span class="cv-meta">Lecture · Salzburg University</span>
+                </li>
+                <li>
+                  <span class="cv-title">Master's thesis (M.Ed.) Seminar for Mathematics</span>
+                  <span class="cv-meta">Salzburg University</span>
+                </li>
               </ul>
-               <h3>Summer Semester 2025</h3>
-              <ul>
-              <li>Lecture <i>Introduction to didactics for mathematics I</i>,  Salzburg University</li>
-              <li>Seminar<i>Subject-Specific Didactics Project -- Current Topics in Mathematics Education</i>, Salzburg University </li>
+            </div>
+            <div class="cv-row">
+              <div class="cv-when">Winter 2023/24</div>
+              <ul class="cv-list">
+                <li>
+                  <span class="cv-title">Master's thesis (M.Ed.) Seminar for Mathematics</span>
+                  <span class="cv-meta">Salzburg University</span>
+                </li>
+                <li>
+                  <span class="cv-title">Didactics seminar</span>
+                  <span class="cv-meta">Salzburg University</span>
+                </li>
               </ul>
-              <h3>Winter Semester 2024/25</h3>
-              <ul>
-              <li>Lecture <i>Introduction to didactics for mathematics II</i>,  Salzburg University</li>
-              <li><i>Didactics seminar</i>,  Salzburg University</li>
+            </div>
+            <div class="cv-row">
+              <div class="cv-when">Summer 2023</div>
+              <ul class="cv-list">
+                <li>
+                  <span class="cv-title">Fundamentals of Artificial Intelligence and its Application in all School Subjects</span>
+                  <span class="cv-meta">Seminar · KIT</span>
+                </li>
+                <li>
+                  <span class="cv-title">Data Analysis and Big Data</span>
+                  <span class="cv-meta">Seminar · Hochschule Biberach</span>
+                </li>
               </ul>
-
-
-              <h3>Summer Semester 2024</h3>
-              <ul>
-              <li>Lecture <i>Introduction to didactics for mathematics I</i>,  Salzburg University</li>
-              <li>Lecture <i>Introduction to didactics for mathematics II</i>,  Salzburg University</li>
-              <li><i>Master's thesis (M.Ed.) Seminar for Mathematics</i>,  Salzburg University</li>
+            </div>
+            <div class="cv-row">
+              <div class="cv-when">Winter 2022/23</div>
+              <ul class="cv-list">
+                <li>
+                  <span class="cv-title">Fundamentals of Artificial Intelligence and its Application in all School Subjects</span>
+                  <span class="cv-meta">Seminar · University of Konstanz</span>
+                </li>
+                <li>
+                  <span class="cv-title">Digital-Based Learning Contexts in Mathematics Education</span>
+                  <span class="cv-meta">Seminar · KIT</span>
+                </li>
               </ul>
-              <h3>Winter Semester 2023/24</h3>
-              <ul>
-              <li><i>Master's thesis (M.Ed.) Seminar for Mathematics</i>,  Salzburg University</li>
-              <li><i>Didactics seminar</i>,  Salzburg University</li>
+            </div>
+            <div class="cv-row">
+              <div class="cv-when">Winter 21/22</div>
+              <ul class="cv-list">
+                <li>
+                  <span class="cv-title">Fundamentals of Artificial Intelligence and its Application in All School Subjects</span>
+                  <span class="cv-meta">Block seminar · University of Konstanz</span>
+                </li>
               </ul>
-              <h3>Summer Semester 2023</h3>
-              <ul>
-              <li>Seminar <i>Fundamentals of Artificial Intelligence and its Application in all School Subjects</i>, KIT</li>
-              <li>Seminar <i>Data Analysis and Big Data</i>, Hochschule Biberach</li>
+            </div>
+            <div class="cv-row">
+              <div class="cv-when">Winter 19/20, Summer 20, Winter 20/21</div>
+              <ul class="cv-list">
+                <li>
+                  <span class="cv-title">Individual Subject-Specific Didactics Project</span>
+                  <span class="cv-meta">Seminar · Karlsruhe Institute of Technology (KIT)</span>
+                </li>
               </ul>
-              <h3>Winter Semester 2022/23</h3>
-              <ul>
-              <li>Seminar <i>Fundamentals of Artificial Intelligence and its Application in all School Subjects</i>, University of Konstanz</li>
-              <li>Seminar <i>Digital-Based Learning Contexts in Mathematics Education</i>, KIT</li>
+            </div>
+            <div class="cv-row">
+              <div class="cv-when">Summer 2018 and 2019</div>
+              <ul class="cv-list">
+                <li>
+                  <span class="cv-title">Excursion Week on Mathematical Modeling (CAMMP week Pro)</span>
+                  <span class="cv-meta">Seminar for students in the B.Sc./M.Sc. Mathematics, Simulation Science, and CES programs, RWTH Aachen University</span>
+                </li>
               </ul>
-
-              <details>
-              <summary style="font-size: 1.3em; font-weight: bold; cursor: pointer;">2014–2021</summary>
-              <ul>
-              <li><b>Winter Semester 21/22:</b> Block seminar <i>Fundamentals of Artificial Intelligence and its Application in All School Subjects</i>, University of Konstanz</li>
-              <li><b>Winter Semester 19/20, Summer Semester 20, Winter Semester 20/21:</b> Seminar <i>Individual Subject-Specific Didactics Project</i>, Karlsruhe Institute of Technology (KIT)</li>
-              <li><b>Summer Semesters 2018 and 2019:</b> <i>Excursion Week on Mathematical Modeling (CAMMP week Pro)</i>, seminar for students in the B.Sc./M.Sc. Mathematics, Simulation Science, and CES programs, RWTH Aachen University</li>
-              <li><b>Winter Semester 2014/15:</b> Tutor for Higher Mathematics I, RWTH Aachen University</li>
+            </div>
+            <div class="cv-row">
+              <div class="cv-when">Winter 2014/15</div>
+              <ul class="cv-list">
+                <li>
+                  <span class="cv-title">Tutor for Higher Mathematics I</span>
+                  <span class="cv-meta">RWTH Aachen University</span>
+                </li>
               </ul>
-              </details>
-              <h2>Supervised Theses</h2>
-              <ul>
-              <li>S. U. (ongoing). Promoting Critical Statistical Literacy: Fairness in Data-Driven Decision-Making Systems</li>
-              <li>A. F. (ongoing). Intelligent Tutoring Systems for Fostering Mathematical Modeling Competence, Master’s Thesis, University of Salzburg</li>
-              <li>T. L. (2025). Promoting Epistemic Agency – Computational Essays in Computer-Supported Mathematical Modeling Weeks, Master’s Thesis, University of Salzburg</li>
-              <li>M. P. (2025). AI Education in Mathematics Teaching – Development and Testing of a Teaching Unit on k-Nearest Neighbors Classification, Master’s Thesis, University of Salzburg</li>
-              <li>A. E. (2025). The "Scary Subject" Math – Is Math Anxiety a Real Problem in Upper Austria’s Schools?, Master’s Thesis, University of Salzburg</li>
-              <li>L. Q. (2025). Classification Problems and Machine Learning in Lower Secondary Education, Master’s Thesis, University of Salzburg</li>
-              <li>S. D. (2023). Optimization of Wind Turbines as a Topic for Interdisciplinary Computer-Aided Modeling Projects, Bachelor's Thesis, KIT.</li>
-              <li>R. M. (2023). Recommender Systems and Artificial Intelligence – Development and Evaluation of an Interdisciplinary Learning Module on the Topic of AI in the Media Industry, Master's Thesis.</li>
-              <li>K. H. (2022). Activity Recognition on Smartphones – Development of Teaching Material for Computer-Aided Mathematical Modeling Projects, Master's Thesis, KIT.</li>
-              <li>L. R. (2021). Recommendation Systems Based on Neighborhood Methods – Mathematical-Subject Discussion and Development of Digital Learning Material for the Netflix Challenge for Secondary Level II Students, Bachelor's Thesis, KIT.</li>
-              <li>K. H. (2020). Development of Teaching Material on Solar Energy within an Interdisciplinary Mathematical Modeling Project, Bachelor's Thesis, KIT.</li>
-              <li>L. S. (2019). Machine Learning - Automatic Image Recognition with Mathematics?! A Teaching-Learning Module in the Context of a Mathematical Modeling Day for Upper Secondary Students, Master's Thesis, RWTH Aachen.</li>
+            </div>
+          </details>
+          <h2>Supervised Theses</h2>
+          <div class="cv-row">
+            <div class="cv-when">ongoing</div>
+            <ul class="cv-list">
+              <li>
+                <span class="cv-title">Promoting Critical Statistical Literacy: Fairness in Data-Driven Decision-Making Systems</span>
+                <span class="cv-meta">S. U.</span>
+              </li>
+              <li>
+                <span class="cv-title">Intelligent Tutoring Systems for Fostering Mathematical Modeling Competence</span>
+                <span class="cv-meta">Master’s Thesis, University of Salzburg · A. F.</span>
+              </li>
+            </ul>
+          </div>
+          <div class="cv-row">
+            <div class="cv-when">2025</div>
+            <ul class="cv-list">
+              <li>
+                <span class="cv-title">Promoting Epistemic Agency – Computational Essays in Computer-Supported Mathematical Modeling Weeks</span>
+                <span class="cv-meta">Master’s Thesis, University of Salzburg · T. L.</span>
+              </li>
+              <li>
+                <span class="cv-title">AI Education in Mathematics Teaching – Development and Testing of a Teaching Unit on k-Nearest Neighbors Classification</span>
+                <span class="cv-meta">Master’s Thesis, University of Salzburg · M. P.</span>
+              </li>
+              <li>
+                <span class="cv-title">The "Scary Subject" Math – Is Math Anxiety a Real Problem in Upper Austria’s Schools?</span>
+                <span class="cv-meta">Master’s Thesis, University of Salzburg · A. E.</span>
+              </li>
+              <li>
+                <span class="cv-title">Classification Problems and Machine Learning in Lower Secondary Education</span>
+                <span class="cv-meta">Master’s Thesis, University of Salzburg · L. Q.</span>
+              </li>
+            </ul>
+          </div>
+          <details class="cv-more">
+            <summary>Earlier theses (6)</summary>
+            <div class="cv-row">
+              <div class="cv-when">2023</div>
+              <ul class="cv-list">
+                <li>
+                  <span class="cv-title">Optimization of Wind Turbines as a Topic for Interdisciplinary Computer-Aided Modeling Projects</span>
+                  <span class="cv-meta">Bachelor's Thesis, KIT · S. D.</span>
+                </li>
+                <li>
+                  <span class="cv-title">Recommender Systems and Artificial Intelligence – Development and Evaluation of an Interdisciplinary Learning Module on the Topic of AI in the Media Industry</span>
+                  <span class="cv-meta">Master's Thesis · R. M.</span>
+                </li>
               </ul>
+            </div>
+            <div class="cv-row">
+              <div class="cv-when">2022</div>
+              <ul class="cv-list">
+                <li>
+                  <span class="cv-title">Activity Recognition on Smartphones – Development of Teaching Material for Computer-Aided Mathematical Modeling Projects</span>
+                  <span class="cv-meta">Master's Thesis, KIT · K. H.</span>
+                </li>
+              </ul>
+            </div>
+            <div class="cv-row">
+              <div class="cv-when">2021</div>
+              <ul class="cv-list">
+                <li>
+                  <span class="cv-title">Recommendation Systems Based on Neighborhood Methods – Mathematical-Subject Discussion and Development of Digital Learning Material for the Netflix Challenge for Secondary Level II Students</span>
+                  <span class="cv-meta">Bachelor's Thesis, KIT · L. R.</span>
+                </li>
+              </ul>
+            </div>
+            <div class="cv-row">
+              <div class="cv-when">2020</div>
+              <ul class="cv-list">
+                <li>
+                  <span class="cv-title">Development of Teaching Material on Solar Energy within an Interdisciplinary Mathematical Modeling Project</span>
+                  <span class="cv-meta">Bachelor's Thesis, KIT · K. H.</span>
+                </li>
+              </ul>
+            </div>
+            <div class="cv-row">
+              <div class="cv-when">2019</div>
+              <ul class="cv-list">
+                <li>
+                  <span class="cv-title">Machine Learning - Automatic Image Recognition with Mathematics?! A Teaching-Learning Module in the Context of a Mathematical Modeling Day for Upper Secondary Students</span>
+                  <span class="cv-meta">Master's Thesis, RWTH Aachen · L. S.</span>
+                </li>
+              </ul>
+            </div>
+          </details>
     design:
       columns: '2'
 
@@ -252,67 +410,176 @@ sections:
       title: Outreach
       subtitle: Teacher Trainings and School Projects
       text: |
-              <h2>Teacher Training and Professional Development</h2>
-              <h3>2026</h3>
-              <ul>
-                <li><b>Education about AI and Data Science in Mathematics Teaching,</b> Workshop at the University of Education Upper Austria, Linz, Austria, November 2026
-                  <details><summary style="cursor: pointer;">Abstract</summary>The workshop offers insight into the mathematical foundations of AI systems and ways of including AI as a topic in mathematics teaching. After a general introduction, tested teaching and learning materials for lower secondary (from grade 8) and upper secondary level are presented. In several hands-on phases, participants explore the materials and develop concepts for using them in class.</details>
-                </li>
-              </ul>
-              <h3>2025</h3>
-              <ul>
-               <li><b>AI as a Topic for Mathematics Teaching,</b> Organization of the teacher training program at the Mathe-Cup day, including a talk, Salzburg, Austria, April 2025</li>
-               <li><b>Education about AI in Mathematics Teaching,</b> Two one-day teacher trainings at the invitation of the Deutschschweizerische Mathematikkommission (German-Swiss Mathematics Commission) and ETH, Zürich, Switzerland, March 2025</li>
-               <li><b>Using Mathematics to Build a General Understanding of Artificial Intelligence,</b> Talk at the Day of Mathematics for teachers in Swabia, University of Augsburg, Germany, March 2025</li>
-              </ul>
-              <h3>2024</h3>
-              <ul>
-               <li><b>AI Education in  Mathematics Education,</b> Workshop on the 34th Swiss Day of Mathematics and Teaching 2024, Zürich, Switzerland, September 2024</li>
-               <li><b>AI as a Topic in Mathematics Teaching,</b> Workshop at the ISTRON Teachers Day 2024, Frankfurt, Germany, September 2024</li>
-               <li><b>AI Education in  Mathematics Education,</b> Talk and Workshop on the Austrian Day of Mathematics Education 2024, Linz, Austria, September 2024</li>
-               <li><b>Education with and about AI in the classroom,</b> Two Workshops on the Day of Digital Teaching, Salzburg, Austria, June 2024</li>
-               <li><b>Opening the Blackbox - A commonly understandable insight into the fundamentals of AI for all subjects,</b> Workshop for teachers at BHAK /BHAS 1, Salzburg, May 2024</li>
-               </ul>
-              <h3>2023</h3>
-              <ul>
-              <li><b>Exploring Modern Applications of Mathematics through Computer-Aided Materials,</b> Workshop at the Teachers Day of the ISTRON Conference, Vienna, September 2023</li>
-              <li><b>Opening the Blackbox - A commonly understandable insight into the fundamentals of AI for all subjects,</b> invited presentation as part of the teacher training series "Opportunities & Risks of the Digital Transformation" by ZSL and ZLB, Karlsruhe, June 2023</li>
-              <li><b>Mathematical Modeling and Data Science,</b> (multi-day) Training for participating teachers at CAMMP week, Belgium, June 2023</li>
-              <li><b>Exploring modern applications computer-aided,</b> Workshop at the Digital Mathematical Tools Conference, Karlsruhe, March 2023</li>
-              </ul>
-              <h3>2022</h3>
-              <ul>
-              <li><b>Fundamentals of AI and Its Application in All Subjects,</b> Justus Liebig University Giessen, invited workshop (6 hours) for (prospective) teachers, online, November 2022</li>
-              <li><b>Digital learning materials for AI and Data Science in mathematics education,</b> Workshop at the Teachers Day of the ISTRON Conference, Karlsruhe, November 2022</li>
-              <li><b>Opportunities for Machine Learning in Mathematics Education,</b> Teacher Training by invitation from the Department of Education and Sports of the City of Munich, Munich, September 2022</li>
-              </ul>
-              <h3>2018 – 2021</h3>
-              <ul>
-              <li>Invited Workshop for prospective teachers in the seminar on "Applied Mathematics Education", TU Darmstadt, online, June 2021</li>
-              <li><b>Materials for Computer-Aided Solar Energy Research with high-school students,</b> Teacher Training as part of the STEM Congress, online, November 2020</li>
-              <li>Workshop for Teacher Education Students in the Seminar on "Digital Tools for Mathematics Education", KIT, online, July 2020</li>
-              <li>Invited Workshop for prospective teachers in the Seminar on "Application and Modeling", RWTH Aachen, online, June 2020</li>
-              <li>Invited Workshop for prospective teachers  in the Seminar on "Application and Modeling", RWTH Aachen, Aachen, November 2019</li>
-              <li><b>Solar Energy research with high-school students in the context of a computer-aided project day,</b> presentation at the Teachers Day of the ISTRON Conference, Berlin, September 2019</li>
-              <li><b>Opportunities for Machine Learning in Mathematics Education,</b> Presentation at the Teachers Day of the ISTRON Conference, Würzburg, October 2018</li>
-              </ul>
-              <h2>School Projects</h2>
-               <ul>     
-               <li><b>09–12/2022:</b> Design and implementation of the project course <a href="https://www.scc.kit.edu/forschung/16168.php">Girls Do STEM - solving real problems with math and AI</a>, Karlsruhe</li>
-              <li><b>Summer Semester 2021:</b> Design and Implementation of the <a href="https://www.scc.kit.edu/forschung/14727.php">Introductory Course Mathematics for high-school students</a> at KIT</li>
-              <li><b>10/2019:</b> Design and implementation of mathematical modeling days at the Autonomous University of Baja California, Tijuana, Mexico</li>
-              <li><b>Since 2019:</b> Organization and supervision of various mathematical modeling weeks for high-school students (<a href="https://www.cammp.online/21.php">CAMMP week</a>)</li>
-              <li><b>Since 2015:</b> Organization, design, and supervision of numerous mathematical modeling days for high-school students (<a href="https://www.cammp.online/116.php">CAMMP day</a>, RWTH Aachen and KIT)</li> 
-              <li><b>2017:</b> Substitute teacher at Einhard Gymnasium Aachen</li>
-              </ul>
-               <div style="display: flex; justify-content: center; gap: 30px; margin-bottom: 20px;">
-                <a href="https://www.cammp.online/" style="width: 45%; text-align: center;">
-                    <img src="/images/cammp.png" alt="CAMMP logo" style="max-width: 100%; height: auto;">
-                </a>
-                <a href="https://ki-macht-schule.de/" style="width: 40%; text-align: center;">
-                    <img src="/images/kims2.svg" alt="KImS Logo" style="max-width: 100%; height: auto;">
-                </a>
-                </div>
+        <h2>Teacher Training and Professional Development</h2>
+        <div class="cv-row">
+          <div class="cv-when">2026</div>
+          <ul class="cv-list">
+            <li>
+              <span class="cv-title">Education about AI and Data Science in Mathematics Teaching</span>
+              <span class="cv-meta">Workshop at the University of Education Upper Austria, Linz, Austria, November 2026</span>
+              <details class="cv-abs"><summary style="cursor: pointer;">Abstract</summary>The workshop offers insight into the mathematical foundations of AI systems and ways of including AI as a topic in mathematics teaching. After a general introduction, tested teaching and learning materials for lower secondary (from grade 8) and upper secondary level are presented. In several hands-on phases, participants explore the materials and develop concepts for using them in class.</details>
+            </li>
+          </ul>
+        </div>
+        <div class="cv-row">
+          <div class="cv-when">2025</div>
+          <ul class="cv-list">
+            <li>
+              <span class="cv-title">AI as a Topic for Mathematics Teaching</span>
+              <span class="cv-meta">Organization of the teacher training program at the Mathe-Cup day, including a talk, Salzburg, Austria, April 2025</span>
+            </li>
+            <li>
+              <span class="cv-title">Education about AI in Mathematics Teaching</span>
+              <span class="cv-meta">Two one-day teacher trainings at the invitation of the Deutschschweizerische Mathematikkommission (German-Swiss Mathematics Commission) and ETH, Zürich, Switzerland, March 2025</span>
+            </li>
+            <li>
+              <span class="cv-title">Using Mathematics to Build a General Understanding of Artificial Intelligence</span>
+              <span class="cv-meta">Talk at the Day of Mathematics for teachers in Swabia, University of Augsburg, Germany, March 2025</span>
+            </li>
+          </ul>
+        </div>
+        <details class="cv-more">
+          <summary>Teacher training 2018–2024 (19)</summary>
+          <div class="cv-row">
+            <div class="cv-when">2024</div>
+            <ul class="cv-list">
+              <li>
+                <span class="cv-title">AI Education in Mathematics Education</span>
+                <span class="cv-meta">Workshop on the 34th Swiss Day of Mathematics and Teaching 2024, Zürich, Switzerland, September 2024</span>
+              </li>
+              <li>
+                <span class="cv-title">AI as a Topic in Mathematics Teaching</span>
+                <span class="cv-meta">Workshop at the ISTRON Teachers Day 2024, Frankfurt, Germany, September 2024</span>
+              </li>
+              <li>
+                <span class="cv-title">AI Education in Mathematics Education</span>
+                <span class="cv-meta">Talk and Workshop on the Austrian Day of Mathematics Education 2024, Linz, Austria, September 2024</span>
+              </li>
+              <li>
+                <span class="cv-title">Education with and about AI in the classroom</span>
+                <span class="cv-meta">Two Workshops on the Day of Digital Teaching, Salzburg, Austria, June 2024</span>
+              </li>
+              <li>
+                <span class="cv-title">Opening the Blackbox - A commonly understandable insight into the fundamentals of AI for all subjects</span>
+                <span class="cv-meta">Workshop for teachers at BHAK /BHAS 1, Salzburg, May 2024</span>
+              </li>
+            </ul>
+          </div>
+          <div class="cv-row">
+            <div class="cv-when">2023</div>
+            <ul class="cv-list">
+              <li>
+                <span class="cv-title">Exploring Modern Applications of Mathematics through Computer-Aided Materials</span>
+                <span class="cv-meta">Workshop at the Teachers Day of the ISTRON Conference, Vienna, September 2023</span>
+              </li>
+              <li>
+                <span class="cv-title">Opening the Blackbox - A commonly understandable insight into the fundamentals of AI for all subjects</span>
+                <span class="cv-meta">Invited presentation as part of the teacher training series "Opportunities &amp; Risks of the Digital Transformation" by ZSL and ZLB, Karlsruhe, June 2023</span>
+              </li>
+              <li>
+                <span class="cv-title">Mathematical Modeling and Data Science</span>
+                <span class="cv-meta">(multi-day) Training for participating teachers at CAMMP week, Belgium, June 2023</span>
+              </li>
+              <li>
+                <span class="cv-title">Exploring modern applications computer-aided</span>
+                <span class="cv-meta">Workshop at the Digital Mathematical Tools Conference, Karlsruhe, March 2023</span>
+              </li>
+            </ul>
+          </div>
+          <div class="cv-row">
+            <div class="cv-when">2022</div>
+            <ul class="cv-list">
+              <li>
+                <span class="cv-title">Fundamentals of AI and Its Application in All Subjects</span>
+                <span class="cv-meta">Justus Liebig University Giessen, invited workshop (6 hours) for (prospective) teachers, online, November 2022</span>
+              </li>
+              <li>
+                <span class="cv-title">Digital learning materials for AI and Data Science in mathematics education</span>
+                <span class="cv-meta">Workshop at the Teachers Day of the ISTRON Conference, Karlsruhe, November 2022</span>
+              </li>
+              <li>
+                <span class="cv-title">Opportunities for Machine Learning in Mathematics Education</span>
+                <span class="cv-meta">Teacher Training by invitation from the Department of Education and Sports of the City of Munich, Munich, September 2022</span>
+              </li>
+            </ul>
+          </div>
+          <div class="cv-row">
+            <div class="cv-when">2018–2021</div>
+            <ul class="cv-list">
+              <li>
+                <span class="cv-title">Invited Workshop for prospective teachers in the seminar on "Applied Mathematics Education"</span>
+                <span class="cv-meta">TU Darmstadt, online, June 2021</span>
+              </li>
+              <li>
+                <span class="cv-title">Materials for Computer-Aided Solar Energy Research with high-school students</span>
+                <span class="cv-meta">Teacher Training as part of the STEM Congress, online, November 2020</span>
+              </li>
+              <li>
+                <span class="cv-title">Workshop for Teacher Education Students in the Seminar on "Digital Tools for Mathematics Education"</span>
+                <span class="cv-meta">KIT, online, July 2020</span>
+              </li>
+              <li>
+                <span class="cv-title">Invited Workshop for prospective teachers in the Seminar on "Application and Modeling"</span>
+                <span class="cv-meta">RWTH Aachen, online, June 2020</span>
+              </li>
+              <li>
+                <span class="cv-title">Invited Workshop for prospective teachers in the Seminar on "Application and Modeling"</span>
+                <span class="cv-meta">RWTH Aachen, Aachen, November 2019</span>
+              </li>
+              <li>
+                <span class="cv-title">Solar Energy research with high-school students in the context of a computer-aided project day</span>
+                <span class="cv-meta">Presentation at the Teachers Day of the ISTRON Conference, Berlin, September 2019</span>
+              </li>
+              <li>
+                <span class="cv-title">Opportunities for Machine Learning in Mathematics Education</span>
+                <span class="cv-meta">Presentation at the Teachers Day of the ISTRON Conference, Würzburg, October 2018</span>
+              </li>
+            </ul>
+          </div>
+        </details>
+        <h2>School Projects</h2>
+        <div class="cv-row">
+          <div class="cv-when">Since 2019</div>
+          <ul class="cv-list">
+            <li>Organization and supervision of various mathematical modeling weeks for high-school students (<a href="https://www.cammp.online/21.php">CAMMP week</a>)</li>
+          </ul>
+        </div>
+        <div class="cv-row">
+          <div class="cv-when">Since 2015</div>
+          <ul class="cv-list">
+            <li>Organization, design, and supervision of numerous mathematical modeling days for high-school students (<a href="https://www.cammp.online/116.php">CAMMP day</a>, RWTH Aachen and KIT)</li>
+          </ul>
+        </div>
+        <details class="cv-more">
+          <summary>More projects (4)</summary>
+          <div class="cv-row">
+            <div class="cv-when">09–12/2022</div>
+            <ul class="cv-list">
+              <li>Design and implementation of the project course <a href="https://www.scc.kit.edu/forschung/16168.php">Girls Do STEM - solving real problems with math and AI</a>, Karlsruhe</li>
+            </ul>
+          </div>
+          <div class="cv-row">
+            <div class="cv-when">Summer 2021</div>
+            <ul class="cv-list">
+              <li>Design and Implementation of the <a href="https://www.scc.kit.edu/forschung/14727.php">Introductory Course Mathematics for high-school students</a> at KIT</li>
+            </ul>
+          </div>
+          <div class="cv-row">
+            <div class="cv-when">10/2019</div>
+            <ul class="cv-list">
+              <li>Design and implementation of mathematical modeling days at the Autonomous University of Baja California, Tijuana, Mexico</li>
+            </ul>
+          </div>
+          <div class="cv-row">
+            <div class="cv-when">2017</div>
+            <ul class="cv-list">
+              <li>Substitute teacher at Einhard Gymnasium Aachen</li>
+            </ul>
+          </div>
+        </details>
+        <div class="cv-logos">
+          <div style="display: flex; justify-content: center; gap: 30px; margin-bottom: 20px;"><a href="https://www.cammp.online/" style="width: 45%; text-align: center;"><img alt="CAMMP logo" src="/images/cammp.png" style="max-width: 100%; height: auto;"/></a><a href="https://ki-macht-schule.de/" style="width: 40%; text-align: center;"><img alt="KImS Logo" src="/images/kims2.svg" style="max-width: 100%; height: auto;"/></a></div>
+        </div>
     design:
       columns: '2'
   # - block: accomplishments
