@@ -27,7 +27,7 @@ sections:
         - title: Assistenzprofessorin für Didaktik der Mathematik (Tenure Track)
           company: Universität Salzburg
           company_url: 'https://www.plus.ac.at/mathematik/fachbereich/team/schoenbrodt-sarah/'
-          company_logo: Logo_PLUS
+          company_logo: Logo_PLUS_new
           location: Salzburg, Österreich
           date_start: '2023-11-01'
           date_end: ''

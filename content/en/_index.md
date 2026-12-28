@@ -27,7 +27,7 @@ sections:
         - title: Assistant Professor (Tenure Track)
           company: University of Salzburg
           company_url: 'https://www.plus.ac.at/mathematics/department/staff/schoenbrodt-sarah/?lang=en'
-          company_logo: Logo_PLUS
+          company_logo: Logo_PLUS_new
           location: Salzburg, Austria
           date_start: '2023-11-01'
           date_end: ''
