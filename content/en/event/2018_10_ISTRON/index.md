@@ -2,12 +2,12 @@
 
 title: Chancen für Machine Learning im Mathematikunterricht (Sek. II)
 
-event: Lehrkräftetag der ISTRON-Herbsttagung
+event: Teachers Day of the ISTRON Conference
 # event_url: https://www.math.uni-konstanz.de/algebra/Schoenbrodt_Perspektiven_Mathematikdidaktik.pdf
 
 location: Würzburg
 
-summary:  Vortrag auf dem Lehrkräftetag der ISTRON-Herbsttagung
+summary: Talk at the Teachers Day of the ISTRON Conference
 # abstract: ''
 
 # Talk start and end times.

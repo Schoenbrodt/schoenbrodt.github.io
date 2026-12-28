@@ -137,7 +137,7 @@ sections:
   - block: markdown
     id: awards
     content:
-      title: Preise, Aus- zeichnungen und Stipendien
+      title: Preise, Aus­zeichnungen und Stipendien
       text:   <ul> 
               <li><b>Ideenwettbewerb im Rahmen der Civic Innovation Plattform des Bundesministeriums für Arbeit und Soziales,</b> Auszeichnung der Idee „KI-Lehrplattform“ in Kooperation der Initiative KI macht Schule und des KIT, 2023</li>
               <li><b>Springer BestMasters,</b> Auszeichnung für eine herausragende Masterarbeit, 2018</li>
@@ -228,7 +228,7 @@ sections:
               </details>
               <h2>Betreute Abschlussarbeiten</h2>
               <ul>
-              <li>S. U. (laufend). Förderung von Critical Statistical Literacy: Fairness in datengetriebenen Entscheidungssystemen/li>
+              <li>S. U. (laufend). Förderung von Critical Statistical Literacy: Fairness in datengetriebenen Entscheidungssystemen</li>
               <li>A.F. (laufend). Intelligente Tutorensysteme zur Förderung von mathematischer Modellierungskompetenz, Masterarbeit, Universität Salzburg</li>
               <li>T.L. (2025). Förderung von Epistemic Agency -- Computational Essays in computergestützten mathematischen Modellierungswochen, Masterarbeit, Universität Salzburg</li>
               <li>M.P. (2025). KI-Bildung im Mathematikunterricht -- Entwicklung und Erprobung einer Unterrichtseinheit zur k-Nächste-Nachbarn-Klassifikation, Masterarbeit, Universität Salzburg</li>
@@ -253,8 +253,8 @@ sections:
         <h2>Aus- und Fortbildung von Lehrkräften</h2>
         <h3>2025</h3> 
         <ul>
-          <li><b>KI als Thema für den Mathematikunterricht</b>, Organisation  Lehrerfortbildungsprogramms am Tag des Mathe-Cups inkl. Vortrag, Salzburg, April 2025</li>
-          <li><b>Bildung über KI im Mathematikunterricht,</b> zwei eintägige Fortbildungen auf Einladung der Deutschschweizerische Mathematikkommission und ETH, Zürich, März 2025</li>
+          <li><b>KI als Thema für den Mathematikunterricht</b>, Organisation des Lehrerfortbildungsprogramms am Tag des Mathe-Cups inkl. Vortrag, Salzburg, April 2025</li>
+          <li><b>Bildung über KI im Mathematikunterricht,</b> zwei eintägige Fortbildungen auf Einladung der Deutschschweizerischen Mathematikkommission und der ETH, Zürich, März 2025</li>
           <li><b>Mit Mathematik zu einem allgemeinbildenden Verständnis von Künstlicher Intelligenz,</b>  Vortrag auf dem Tag der Mathematik für Lehrkräfte in Schwaben, Universität Augsburg, März 2025</li>
         </ul>
         <h3>2024</h3> 
@@ -268,7 +268,7 @@ sections:
               <h3>2023</h3> 
                <ul>
                <li><b>Moderne Anwendungen der Mathematik computergestützt erarbeiten,</b> Workshop auf dem Lehrkräftetag der ISTRON-Herbsttagung, Wien, September 2023</li>
-               <li><b>Opening the Blackbox - Ein allgemeinverständlicher Einblick in die Grundlagen der KI für alle Schulfächer,</b> eingeladener Vortrag im Rahmen der Fortbilungsreihe Chancen & Risiken der digitalen Transformation von ZSL und ZLB, Karlsruhe, Juni 2023</li>
+               <li><b>Opening the Blackbox - Ein allgemeinverständlicher Einblick in die Grundlagen der KI für alle Schulfächer,</b> eingeladener Vortrag im Rahmen der Fortbildungsreihe Chancen & Risiken der digitalen Transformation von ZSL und ZLB, Karlsruhe, Juni 2023</li>
                <li><b>Mathematische Modellierung und Data Science,</b> (mehrtägige) Fortbildung für teilnehmende Lehrkräfte der CAMMP week, Belgien, Juni 2023 </li>
                <li><b>Moderne Anwendungen computergestützt erarbeiten,</b> Workshop auf der Digitale Mathematische Werkzeuge-Tagung, Karlsruhe, März 2023</li>
                </ul>
@@ -284,8 +284,8 @@ sections:
                <li>Workshop für Lehramtsstudierende im Seminar Digitale Werkzeuge für den Mathematikunterricht, KIT, online, Juli 2020</li>
                <li>Eingeladener Workshop für Lehramtsstudierende im Seminar Anwendung und Modellierung, RWTH Aachen, online, Juni 2020</li>
                 <li>Eingeladener Workshop für Lehramtsstudierende im Seminar Anwendung und Modellierung, RWTH Aachen, Aachen, November 2019</li>
-               <li><b>Solarenergieforschung mit Schüler/innen im Rahmen eines computergestützten Projekttages (Sek I/II),</b> Vortrag auf dem Lehrkräftetage der ISTRON-Herbsttagung, Berlin, September 2019</li>
-               <li><b>Chancen für Machine Learning im Mathematikunterricht (Sek. II),</b> Vortrag auf dem Lehrkräftetage der ISTRON-Herbsttagung, Würzburg, Oktober 2018  </li>
+               <li><b>Solarenergieforschung mit Schüler/innen im Rahmen eines computergestützten Projekttages (Sek I/II),</b> Vortrag auf dem Lehrkräftetag der ISTRON-Herbsttagung, Berlin, September 2019</li>
+               <li><b>Chancen für Machine Learning im Mathematikunterricht (Sek. II),</b> Vortrag auf dem Lehrkräftetag der ISTRON-Herbsttagung, Würzburg, Oktober 2018  </li>
                </ul>
           </details>
               </body>
@@ -294,7 +294,7 @@ sections:
                <ul>
                <li><b>09-12/2022:</b> Gestaltung und Durchführung des Projektkurses <a href="https://www.scc.kit.edu/forschung/16168.php">Mädels machen MI(NT) - Mit Mathe und KI reale Probleme lösen</a>, Karlsruhe</li>
                <li><b>SoSe 21:</b> Gestaltung und Durchführung des <a href="https://www.scc.kit.edu/forschung/14727.php">Schnupperkurses Mathematik des KIT</a> </li>
-              <li><b>Seit 2020:</b> Gestaltung und Durchführung von Workshops zu KI im Rahmen von<a href="https://ki-macht-schule.de/"> KI macht Schule</a>, Deutschland und Österreich</li>
+              <li><b>Seit 2020:</b> Gestaltung und Durchführung von Workshops zu KI im Rahmen von <a href="https://ki-macht-schule.de/">KI macht Schule</a>, Deutschland und Österreich</li>
                <li><b>10/2019:</b> Gestaltung und Durchführung von mathematischen Modellierungstagen an der Autonomous University of Baja California, Tijuana, Mexiko</li>
                <li><b>2019-2023:</b> Organisation und Betreuung von mathematischen Modellierungswochen für Schüler:innen (<a href="https://www.cammp.online/21.php">CAMMP week</a>)</li> 
                <li><b>Seit 2015:</b> Organisation, Gestaltung und Betreuung zahlreicher mathematischer Modellierungstage für Schüler:innen (<a href="https://www.cammp.online/116.php">CAMMP day</a>, Aachen, Karlsruhe und Salzburg)</li>  

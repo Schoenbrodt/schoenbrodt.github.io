@@ -8,7 +8,7 @@ event_url: https://www.nationalacademies.org/projects/PGA-NETWORKS-25-02/event/4
 
 location: Hybrid (aus Washington D.C., US)
 
-summary:  Vortrag und Mitglied des Planungskommittess eines Workshops der National Academies of Sciences, Engineering and Medicine (NASEM). Zum Thema *International Practices in K-12 Mathematics Education. The Role of Computational Thinking, Data Science, and AI*
+summary:  Vortrag und Mitglied des Planungskomitees eines Workshops der National Academies of Sciences, Engineering and Medicine (NASEM). Zum Thema *International Practices in K-12 Mathematics Education. The Role of Computational Thinking, Data Science, and AI*
 #abstract: ''
 
 # Talk start and end times.

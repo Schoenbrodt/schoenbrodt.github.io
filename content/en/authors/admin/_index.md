@@ -84,11 +84,11 @@ email: ''
 highlight_name: true
 ---
 
-I am an Assistant Professor of Mathematics Education (tenure track) at the University of Salzburg. My research explores how mathematical modelling, data science, and artificial intelligence can contribute to mathematically rigorous, critically reflective, and future-oriented mathematics education.
+I am an Assistant Professor of Mathematics Education (tenure track) at the University of Salzburg. My research explores how mathematical modeling, data science, and artificial intelligence can contribute to mathematically rigorous, critically reflective, and future-oriented mathematics education.
 
-To this end, I combine subject-matter didactics research with the design and empirical evaluation of digital learning environments, as well as the transfer of research into schools and teacher education. My work focuses on the mathematical foundations of machine learning; data and data quality; modelling processes; and algorithmic decision-making and fairness.
+To this end, I combine subject-matter didactics research with the design and empirical evaluation of digital learning environments, as well as the transfer of research into schools and teacher education. My work focuses on the mathematical foundations of machine learning; data and data quality; modeling processes; and algorithmic decision-making and fairness.
 
-Through <a href="https://www.cammp.online/">CAMMP</a> and <a href="http://ki-macht-schule.de">KI macht Schule</a>, I develop research-based programmes and resources on mathematical modelling, data literacy, and AI literacy for students and teachers.
+Through <a href="https://www.cammp.online/">CAMMP</a> and as managing director of <a href="https://ki-macht-schule.at">KI macht Schule Austria</a>, I develop research-based programs and resources on mathematical modeling, data literacy, and AI literacy for students and teachers.
  
 
 {style="text-align: justify;"}

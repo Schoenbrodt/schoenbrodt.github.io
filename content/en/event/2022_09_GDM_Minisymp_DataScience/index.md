@@ -1,6 +1,6 @@
 ---
 
-title: Klassifizierungsprobleme - Maschinelles Lernen und KI Mathematikunterricht
+title: Klassifizierungsprobleme - Maschinelles Lernen und KI im Mathematikunterricht
 
 event: Minisymposium Data Science at the GDM 2022
 #event_url: https://www.scc.kit.edu/forschung/IAMIT2023.php

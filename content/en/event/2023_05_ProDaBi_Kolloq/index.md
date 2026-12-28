@@ -13,7 +13,7 @@ location: Online
 #   postcode: ''
 #   country: Germany
 
-summary: Eingeladener Vortrag im Paderborn Colloquium on Data Science and Artificial Intelligence in School (mit Martin Frank)
+summary: Invited talk in the Paderborn Colloquium on Data Science and Artificial Intelligence in School (with Martin Frank)
 abstract: '
 We will try to argue that mathematical modeling, in the sense of a certain kind of mathematical thinking in an interdisciplinary context, is becoming ever more important in the age of digitalization, the data deluge, and AI. It should therefore play a key role in education.[…]
 

@@ -2,12 +2,12 @@
 
 title: Digitales Lernmaterial zur Netflix Challenge (Sek. II)
 
-event: Didaktische Seminar der Universität Freiburg
+event: Mathematics Education Seminar, University of Freiburg
 # event_url: https://www.math.uni-konstanz.de/algebra/Schoenbrodt_Perspektiven_Mathematikdidaktik.pdf
 
 location: Freiburg, Germany
 
-summary:  Eingeladener Vortrag im didaktischen Seminar der Universität Freiburg 
+summary: Invited talk in the mathematics education seminar at the University of Freiburg
 # abstract: ''
 # Talk start and end times.
 #   End time can optionally be hidden by prefixing the line with `#`.

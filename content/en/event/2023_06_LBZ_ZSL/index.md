@@ -2,7 +2,7 @@
 
 title: Opening the Blackbox - Ein allgemeinverständlicher Einblick in die Grundlagen der KI für alle Schulfächer
 
-event: Eingeladener Vortrag im Rahmen der Vortragsreihe Chancen & Risiken der digitalen Transformation von ZSL und ZLB / KIT
+event: Invited talk in the lecture series "Opportunities & Risks of the Digital Transformation" by ZSL and ZLB / KIT
 event_url: https://www.hoc.kit.edu/zlb/Veranstaltungskalender.php/event/48782?f=%7B%22v%22%3A%22flex%22%2C%22d%22%3A%2220230325%22%7D#calendar_top
 
 location: Karlsruhe, Germany
@@ -13,7 +13,7 @@ location: Karlsruhe, Germany
 #   postcode: ''
 #   country: Germany
 
-summary: Eingeladener Vortrag im Rahmen der Vortragsreihe Chancen & Risiken der digitalen Transformation von ZSL und ZLB / KIT
+summary: Invited talk in the lecture series "Opportunities & Risks of the Digital Transformation" by ZSL and ZLB / KIT
 abstract: 'Im ersten Teil des Vortrags werden die Grundlagen der KI und aktuelle Anwendungsbereiche allgemeinverständlich vermittelt. Dabei werden sowohl mathematisch-informatische Aspekte als auch Anknüpfungspunkte für gesellschaftswissenschaftliche Fächer und für ethische Diskussionen aufgezeigt. Lehrkräfte, auch von Nicht-MINT Fächern, erhalten die Chance ein grundlegendes Verständnis von Methoden und Anwendungsfeldern aus diesem Bereich zu entwickeln. Da sich die Grundlagen der KI zudem gut für die Einbindung in einen zeitgemäßen Mathematik- oder Informatikunterricht eignen, liefert der zweite Teil des Vortrags einen Detaileinblick in erprobte Materialien für eben diese Fächer. 
 Der Vortrag soll allen Lehrkräften (auch Nicht-MINT!) einen grundlegenden Einblick in die Funktionsweisen von KI-Systemen bieten. Es sollen Anknüpfungspunkte für den eigenen Unterricht in verschiedenen Fächern aufgezeigt werden.'
 

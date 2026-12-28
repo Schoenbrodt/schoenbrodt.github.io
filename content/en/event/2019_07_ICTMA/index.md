@@ -8,7 +8,7 @@ event: ICTMA19
 
 location: Hong Kong
 
-summary:  Vortrag auf der ICTMA19
+summary: Talk at ICTMA19
 # abstract: ''
 
 # Talk start and end times.

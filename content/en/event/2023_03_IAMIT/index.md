@@ -7,7 +7,7 @@ event_url: https://www.scc.kit.edu/forschung/IAMIT2023.php
 
 location: Karlsruhe, Germany
 
-summary:  Vortrag beim IAMIT Workshop 2023
+summary: Talk at the IAMIT Workshop 2023
 abstract: '
 Artificial intelligence (AI) is a key technology nowadays and of enormous relevance for
 our society. A central characteristic of applications and methods from the field of AI is that they are

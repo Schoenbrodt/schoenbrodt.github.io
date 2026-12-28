@@ -68,6 +68,7 @@ sections:
           date_end: '2017-01-30'
         # #  description: Taught electronic engineering and researched semiconductor physics.
         - title: Research assistant
+          company: RWTH Aachen University
           company_logo: RWTH_Logo_3
           company_url: 'https://www.rwth-aachen.de/'
          # company_logo: org-x
@@ -235,12 +236,12 @@ sections:
               <li>M. P. (2025). AI Education in Mathematics Teaching – Development and Testing of a Teaching Unit on k-Nearest Neighbors Classification, Master’s Thesis, University of Salzburg</li>
               <li>A. E. (2025). The "Scary Subject" Math – Is Math Anxiety a Real Problem in Upper Austria’s Schools?, Master’s Thesis, University of Salzburg</li>
               <li>L. Q. (2025). Classification Problems and Machine Learning in Lower Secondary Education, Master’s Thesis, University of Salzburg</li>
-              <li>Diehle, S. (2023). Optimization of Wind Turbines as a Topic for Interdisciplinary Computer-Aided Modeling Projects, Bachelor's Thesis, KIT.</li>
-              <li>Maier, R. (2023). Recommender Systems and Artificial Intelligence – Development and Evaluation of an Interdisciplinary Learning Module on the Topic of AI in the Media Industry, Master's Thesis.</li>
-              <li>Hoeffer, K. (2022). Activity Recognition on Smartphones – Development of Teaching Material for Computer-Aided Mathematical Modeling Projects, Master's Thesis, KIT.</li>
-              <li>Rantzau, L. (2021). Recommendation Systems Based on Neighborhood Methods – Mathematical-Subject Discussion and Development of Digital Learning Material for the Netflix Challenge for Secondary Level II Students, Bachelor's Thesis, KIT.</li>
-              <li>Hoeffer, K. (2020). Development of Teaching Material on Solar Energy within an Interdisciplinary Mathematical Modeling Project, Bachelor's Thesis, KIT.</li>
-              <li>Schmidt, L. (2019). Machine Learning - Automatic Image Recognition with Mathematics?! A Teaching-Learning Module in the Context of a Mathematical Modeling Day for Upper Secondary Students, Master's Thesis, RWTH Aachen.</li>
+              <li>S. D. (2023). Optimization of Wind Turbines as a Topic for Interdisciplinary Computer-Aided Modeling Projects, Bachelor's Thesis, KIT.</li>
+              <li>R. M. (2023). Recommender Systems and Artificial Intelligence – Development and Evaluation of an Interdisciplinary Learning Module on the Topic of AI in the Media Industry, Master's Thesis.</li>
+              <li>K. H. (2022). Activity Recognition on Smartphones – Development of Teaching Material for Computer-Aided Mathematical Modeling Projects, Master's Thesis, KIT.</li>
+              <li>L. R. (2021). Recommendation Systems Based on Neighborhood Methods – Mathematical-Subject Discussion and Development of Digital Learning Material for the Netflix Challenge for Secondary Level II Students, Bachelor's Thesis, KIT.</li>
+              <li>K. H. (2020). Development of Teaching Material on Solar Energy within an Interdisciplinary Mathematical Modeling Project, Bachelor's Thesis, KIT.</li>
+              <li>L. S. (2019). Machine Learning - Automatic Image Recognition with Mathematics?! A Teaching-Learning Module in the Context of a Mathematical Modeling Day for Upper Secondary Students, Master's Thesis, RWTH Aachen.</li>
               </ul>
     design:
       columns: '2'
@@ -254,10 +255,10 @@ sections:
               <h2>Teacher Training and Professional Development</h2>
               <h3>2024</h3>
               <ul>
-               <li><b>AI Education in  Mathematics Education,</b> Workshop on the 35th Swiss Day of Mathematics and Teaching 2024, Zürich, Sitzwerland, September 2024</li>
+               <li><b>AI Education in  Mathematics Education,</b> Workshop on the 35th Swiss Day of Mathematics and Teaching 2024, Zürich, Switzerland, September 2024</li>
                <li><b>AI Education in  Mathematics Education,</b> Talk and Workshop on the Austrian Day of Mathematics Education 2024, Linz, Austria, September 2024</li>
-               <li><b>Bildung with and on AI  in the classroom,</b> Two Workshops on the Day of Digital Teaching, Salzburg, Austria, June 2024</li>
-               <li><b>Opening the Blackbox - - A commonly understandable insight into the fundamentals of AI for all subjects,</b> Workshop for teachers at BHAK /BHAS 1, Salzburg, May 2024</li>
+               <li><b>Education with and about AI in the classroom,</b> Two Workshops on the Day of Digital Teaching, Salzburg, Austria, June 2024</li>
+               <li><b>Opening the Blackbox - A commonly understandable insight into the fundamentals of AI for all subjects,</b> Workshop for teachers at BHAK /BHAS 1, Salzburg, May 2024</li>
                </ul>
               <h3>2023</h3>
               <ul>
@@ -285,10 +286,10 @@ sections:
               <h2>School Projects</h2>
                <ul>     
                <li><b>09–12/2022:</b> Design and implementation of the project course <a href="https://www.scc.kit.edu/forschung/16168.php">Girls Do STEM - solving real problems with math and AI</a>, Karlsruhe</li>
-              <li><b>Summer Semester 2021:</b> Design and Implementation of the <a href="https://www.scc.kit.edu/forschung/14727.php">Introductory Course Mathematics for high-school students</a> </li> at KIT</li>
+              <li><b>Summer Semester 2021:</b> Design and Implementation of the <a href="https://www.scc.kit.edu/forschung/14727.php">Introductory Course Mathematics for high-school students</a> at KIT</li>
               <li><b>10/2019:</b> Design and implementation of mathematical modeling days at the Autonomous University of Baja California, Tijuana, Mexico</li>
               <li><b>Since 2019:</b> Organization and supervision of various mathematical modeling weeks for high-school students (<a href="https://www.cammp.online/21.php">CAMMP week</a>)</li>
-              <li><b>Since 2015:</b> Organization, design, and supervision of numerous mathematical modeling days for high-school students (<a href="https://www.cammp.online/116.php">CAMMP day</a>, RWTH Aachen und KIT)</li> 
+              <li><b>Since 2015:</b> Organization, design, and supervision of numerous mathematical modeling days for high-school students (<a href="https://www.cammp.online/116.php">CAMMP day</a>, RWTH Aachen and KIT)</li> 
               <li><b>2017:</b> Substitute teacher at Einhard Gymnasium Aachen</li>
               </ul>
                <div style="display: flex; justify-content: center; gap: 30px; margin-bottom: 20px;">

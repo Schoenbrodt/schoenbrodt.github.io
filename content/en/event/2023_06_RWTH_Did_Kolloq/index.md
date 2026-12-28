@@ -2,7 +2,7 @@
 
 title: Künstliche Intelligenz als Gegenstand des Mathematikunterrichts
 
-event: Eingeladener Vortrag im Rahmen der "Grünen Reihe" (Didaktisches Kolloquium) der RWTH Aachen
+event: Invited talk in the "Grüne Reihe" (mathematics education colloquium) at RWTH Aachen University
 event_url: https://www.mathematik.rwth-aachen.de/go/id/baucdx?#aaaaaaaaabaucut
 
 location: Aachen, Germany
@@ -13,7 +13,7 @@ location: Aachen, Germany
 #   postcode: ''
 #   country: Germany
 
-summary: Eingeladener Vortrag im Rahmen der "Grünen Reihe" (Didaktisches Kolloquium) der RWTH Aachen
+summary: Invited talk in the "Grüne Reihe" (mathematics education colloquium) at RWTH Aachen University
 abstract: '
 Methoden aus dem Bereich Künstliche Intelligenz (KI) verbergen sich hinter zahlreichen Anwendungen unseres Alltags, sei es beim Empfehlungssystem von Netflix, bei ChatGPT oder DeepL. Aus der enormen Relevanz derartiger Anwendungen ergibt sich die Forderung nach einer stärkeren Einbindung von KI-Fragestellungen in den schulischen Unterricht. Unsere These ist, dass dies zu einem großen Teil im Mathematikunterricht stattfinden kann und sollte, denn letztlich ist das, was bei der Bearbeitung von Fragestellungen aus KI und Data Science betrieben wird, mathematische Modellierung mit besonderem Fokus auf dem Umgang mit (zahlreichen) Daten. Die verwendeten mathematischen Methoden sind oftmals elementar und mit Schulwissen zugänglich, z. B. mit analytischer Geometrie.
 

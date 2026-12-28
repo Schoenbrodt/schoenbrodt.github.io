@@ -2,7 +2,7 @@
 
 title: AI Education in School – Theoretical Perspectives and Concepts for Teaching
 
-event: Binational Reserach Colloquium
+event: Binational Research Colloquium
 
 event_url: https://www.bise.uni-konstanz.de/news-termine/binationales-forschungskolloquium/
 

@@ -2,12 +2,12 @@
 
 title: Solarenergieforschung mit Schüler/innen im Rahmen eines computergestützten Projekttages – Optimierung der Spiegel in einem Fresnelkraftwerk (Sek I/II)
 
-event: GDM-Jahrestagung 2020  
+event: GDM Annual Conference 2020
 # event_url: https://www.math.uni-konstanz.de/algebra/Schoenbrodt_Perspektiven_Mathematikdidaktik.pdf
 
 location: Online
 
-summary:  Posterpräsentation auf der GDM-Jahrestagung 2020 
+summary: Poster presentation at the GDM Annual Conference 2020
 # abstract: ''
 
 # Talk start and end times.

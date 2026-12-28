@@ -7,7 +7,7 @@ event: GDM 2021
 
 location: Online
 
-summary:  Vortrag auf der GDM-Jahrestagung 2021
+summary: Talk at the GDM Annual Conference 2021
 # abstract: ''
 
 # Talk start and end times.

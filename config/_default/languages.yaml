@@ -7,6 +7,10 @@ en:
   languageCode: en-us
   # Uncomment for multi-lingual sites, and move English content into `en` sub-folder.
   contentDir: content/en
+  params:
+    marketing:
+      seo:
+        description: 'Sarah Schönbrodt, Assistant Professor of Mathematics Education at the University of Salzburg. Research on mathematical modeling, data science, and AI education.'
 
 # Uncomment the lines below to configure your website in a second language.
 de:

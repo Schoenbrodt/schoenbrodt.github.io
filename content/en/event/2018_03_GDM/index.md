@@ -2,12 +2,12 @@
 
 title: Komplexe Modellierung - Chancen für Maschinelles Lernen im Mathematikunterricht 
 
-event: GDM-Jahrestagung 2018
+event: GDM Annual Conference 2018
 event_url: https://gdmv2018.de/
 
 location: Paderborn
 
-summary:  Vortrag auf der GDM-Jahrestagung 2018 
+summary: Talk at the GDM Annual Conference 2018
 # abstract: ''
 
 # Talk start and end times.

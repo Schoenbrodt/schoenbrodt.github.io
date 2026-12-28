@@ -8,7 +8,7 @@ event_url: https://www.prodabi.de/termine-colloquium/session-11/
 
 location: Online (aus Paderborn)
 
-summary:  Vortrag im ProDaBi Colloquium (mi C. Müller, KIT)
+summary:  Vortrag im ProDaBi Colloquium (mit C. Müller, KIT)
 abstract: 'Data-driven algorithmic decision-making systems, many of them based on machine learning,
 exert a significant influence on societal participation. Yet their deployment frequently
 reproduces or amplifies discrimination, as documented cases in recidivism prediction, hiring

@@ -2,7 +2,7 @@
 
 title: Digitales Lernmaterial zur Netflix Challenge (Sek. II)
 
-event: Didaktische Seminar der Universität Freiburg
+event: Didaktisches Seminar der Universität Freiburg
 # event_url: https://www.math.uni-konstanz.de/algebra/Schoenbrodt_Perspektiven_Mathematikdidaktik.pdf
 
 location: Freiburg, Germany

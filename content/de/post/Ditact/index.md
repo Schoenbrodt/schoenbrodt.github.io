@@ -25,7 +25,7 @@ tags:
 
 ## Women's IT studies
 
-Die [ditact](https://ditact.ac.at/) ist ein erfolgreiches, einzigartiges Informatik- und IT-zentrierte Kursprogramm von Frauen für Frauen in Österreich. Die ditact hat es sich zum Ziel gemacht, mehr Frauen dazu zu motivieren in der IT Fuß zu fassen, in diesen Bereichen aktiv Gestalterinnen zu werden und damit auch in meist gut bezahlten Branchen erfolgreich zu sein. 
+Die [ditact](https://ditact.ac.at/) ist ein erfolgreiches, einzigartiges Informatik- und IT-zentriertes Kursprogramm von Frauen für Frauen in Österreich. Die ditact hat es sich zum Ziel gemacht, mehr Frauen dazu zu motivieren in der IT Fuß zu fassen, in diesen Bereichen aktiv Gestalterinnen zu werden und damit auch in meist gut bezahlten Branchen erfolgreich zu sein. 
 
 Bei der diesjährigen ditact im Herbst bin ich auch als Kursleiterin des [**MI(N)T Workshops für Schülerinnen**](https://ditact.ac.at/course/2532) dabei.  
 

@@ -2,12 +2,12 @@
 
 title: Solarenergieforschung mit Schüler/innen im Rahmen eines computergestützten Projekttages – Optimierung der Spiegel in einem Fresnelkraftwerk (Sek I/II)
 
-event: Lehrkräftetage der ISTRON-Herbsttagung
+event: Teachers Day of the ISTRON Conference
 # event_url: https://www.math.uni-konstanz.de/algebra/Schoenbrodt_Perspektiven_Mathematikdidaktik.pdf
 
 location: Berlin, Germany
 
-summary: Vortrag auf dem Lehrkräftetage der ISTRON-Herbsttagung
+summary: Talk at the Teachers Day of the ISTRON Conference
 # abstract: ''
 
 # Talk start and end times.

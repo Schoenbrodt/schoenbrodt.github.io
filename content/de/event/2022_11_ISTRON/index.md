@@ -2,12 +2,12 @@
 
 title: Mathematische Grundlagen der Künstlichen Intelligenz im Schulunterricht – Chancen für eine Bereicherung des Unterrichts in linearer Algebra
 
-event: Lehrkräftetag der ISTRON-Herbsttagung,
+event: Lehrkräftetag der ISTRON-Herbsttagung
 event_url: https://www.math.kit.edu/didaktik/seite/lehrertagistron/
 
 location: Karlsruhe, Germany
 
-summary:  Hauptvortrag auf dem Lehrkräftetag der ISTRON-Herbsttagung,
+summary:  Hauptvortrag auf dem Lehrkräftetag der ISTRON-Herbsttagung
 abstract: '
 Wer rechnet den Abstand von Punkten zu (Hyper-)Ebenen aus, und das tausendfach pro
 Tag? Unter anderem Amazon, Google, Facebook und Zalando. Und wer zerlegt Matrizen? Netflix.

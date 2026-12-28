@@ -26,7 +26,7 @@ tags:
 Since July 2024, [**KI macht Schule**](http://ki-macht-schule.at) has officially existed in Austria as KI macht Schule Austria gGmbH! 
 
 
-In order to integrate qualitative AI education into lessons throughout the schools, KI macht Schule develops materials and data-safe tools for interdisciplinary AI education. We make these available on our teaching platform [kiwi.schule](https://kiwi.schule) - the central place to go for AI education. We also train teachers of all subjects in advanced training courses on teaching with and about AI and offer workshops for school classes -- courses have already taken place in Vienna, Innsbruck and Salzburg.
+In order to integrate high-quality AI education into lessons throughout the schools, KI macht Schule develops materials and data-safe tools for interdisciplinary AI education. We make these available on our teaching platform [kiwi.schule](https://kiwi.schule) - the central place to go for AI education. We also train teachers of all subjects in advanced training courses on teaching with and about AI and offer workshops for school classes -- courses have already taken place in Vienna, Innsbruck and Salzburg.
 
 I am delighted to be able to make a contribution to AI education in Austria as co-founder and managing director of KI macht Schule Austria!
 

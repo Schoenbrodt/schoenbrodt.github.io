@@ -6,7 +6,7 @@ event: NASEM Workshop on International Practices in K-12 Mathematics Education. 
 
 event_url: https://www.nationalacademies.org/projects/PGA-NETWORKS-25-02/event/46363
 
-location: Hybrid (aus Washington D.C., US)
+location: Hybrid (from Washington D.C., US)
 
 summary:  Talk and membership in the planning committee of a workshop by the National Academies of Sciences, Engineering, and Medicine (NASEM) on *International Practices in K-12 Mathematics Education - The Role of Computational Thinking, Data Science, and AI*.
 #abstract: ''

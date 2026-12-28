@@ -7,7 +7,7 @@ event: Educating the Educators III
 
 location: Freiburg, Germany
 
-summary:  Posterpräsentation auf der ICSE Conference Educating the Educators III (mit Kirsten Wohak)
+summary: Poster presentation at the ICSE Conference Educating the Educators III (with Kirsten Wohak)
 # abstract: ''
 
 # Talk start and end times.
