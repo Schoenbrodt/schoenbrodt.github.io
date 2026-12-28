@@ -319,10 +319,6 @@ sections:
             <div class="cv-when">ongoing</div>
             <ul class="cv-list">
               <li>
-                <span class="cv-title">Promoting Critical Statistical Literacy: Fairness in Data-Driven Decision-Making Systems</span>
-                <span class="cv-meta">S. U.</span>
-              </li>
-              <li>
                 <span class="cv-title">Intelligent Tutoring Systems for Fostering Mathematical Modeling Competence</span>
                 <span class="cv-meta">Master’s Thesis, University of Salzburg · A. F.</span>
               </li>
@@ -331,6 +327,10 @@ sections:
           <div class="cv-row">
             <div class="cv-when">2025</div>
             <ul class="cv-list">
+              <li>
+                <span class="cv-title">Promoting Critical Statistical Literacy: Fairness in Data-Driven Decision-Making Systems</span>
+                <span class="cv-meta">Master’s Thesis, University of Salzburg · S. U.</span>
+              </li>
               <li>
                 <span class="cv-title">Promoting Epistemic Agency – Computational Essays in Computer-Supported Mathematical Modeling Weeks</span>
                 <span class="cv-meta">Master’s Thesis, University of Salzburg · T. L.</span>
@@ -539,9 +539,9 @@ sections:
         </details>
         <h2>School Projects</h2>
         <div class="cv-row">
-          <div class="cv-when">Since 2019</div>
+          <div class="cv-when">Since 2020</div>
           <ul class="cv-list">
-            <li>Organization and supervision of various mathematical modeling weeks for high-school students (<a href="https://www.cammp.online/21.php">CAMMP week</a>)</li>
+            <li>Design and implementation of workshops on AI as part of <a href="https://ki-macht-schule.de/">KI macht Schule</a>, Germany and Austria</li>
           </ul>
         </div>
         <div class="cv-row">
@@ -551,7 +551,7 @@ sections:
           </ul>
         </div>
         <details class="cv-more">
-          <summary>More projects (4)</summary>
+          <summary>More projects (5)</summary>
           <div class="cv-row">
             <div class="cv-when">09–12/2022</div>
             <ul class="cv-list">
@@ -568,6 +568,12 @@ sections:
             <div class="cv-when">10/2019</div>
             <ul class="cv-list">
               <li>Design and implementation of mathematical modeling days at the Autonomous University of Baja California, Tijuana, Mexico</li>
+            </ul>
+          </div>
+          <div class="cv-row">
+            <div class="cv-when">2019–2023</div>
+            <ul class="cv-list">
+              <li>Organization and supervision of various mathematical modeling weeks for high-school students (<a href="https://www.cammp.online/21.php">CAMMP week</a>)</li>
             </ul>
           </div>
           <div class="cv-row">

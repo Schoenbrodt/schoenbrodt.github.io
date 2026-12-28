@@ -321,10 +321,6 @@ sections:
             <div class="cv-when">laufend</div>
             <ul class="cv-list">
               <li>
-                <span class="cv-title">Förderung von Critical Statistical Literacy: Fairness in datengetriebenen Entscheidungssystemen</span>
-                <span class="cv-meta">S. U.</span>
-              </li>
-              <li>
                 <span class="cv-title">Intelligente Tutorensysteme zur Förderung von mathematischer Modellierungskompetenz</span>
                 <span class="cv-meta">Masterarbeit, Universität Salzburg · A. F.</span>
               </li>
@@ -333,6 +329,10 @@ sections:
           <div class="cv-row">
             <div class="cv-when">2025</div>
             <ul class="cv-list">
+              <li>
+                <span class="cv-title">Förderung von Critical Statistical Literacy: Fairness in datengetriebenen Entscheidungssystemen</span>
+                <span class="cv-meta">Masterarbeit, Universität Salzburg · S. U.</span>
+              </li>
               <li>
                 <span class="cv-title">Förderung von Epistemic Agency – Computational Essays in computergestützten mathematischen Modellierungswochen</span>
                 <span class="cv-meta">Masterarbeit, Universität Salzburg · T. L.</span>

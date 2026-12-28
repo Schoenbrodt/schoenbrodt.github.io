@@ -1,6 +1,6 @@
 // Zeitleiste für Lehre und Outreach (siehe content/*/_index.md)
 .cv-row { display: grid; grid-template-columns: 6.5rem 1fr; gap: 0 1.25rem; padding: .75rem 0; border-top: 1px solid rgba(128, 128, 128, .25); }
-.cv-when { font-weight: 700; font-size: .9rem; line-height: 1.7; color: #2962ff; }
+.cv-when { font-weight: 700; font-size: .9rem; line-height: 1.7; color: $sta-link; }
 .article-style ul.cv-list, ul.cv-list { list-style: none; margin: 0; padding: 0; }
 ul.cv-list > li { margin: 0 0 .65rem; line-height: 1.45; }
 ul.cv-list > li:last-child { margin-bottom: 0; }
@@ -9,13 +9,13 @@ ul.cv-list > li:last-child { margin-bottom: 0; }
 
 // Aufklappbare ältere Einträge und Abstracts
 .cv-more { border-top: 1px solid rgba(128, 128, 128, .25); margin-bottom: 2.5rem; }
-.cv-more > summary { cursor: pointer; padding: .75rem 0; font-weight: 600; color: #2962ff; }
+.cv-more > summary { cursor: pointer; padding: .75rem 0; font-weight: 600; color: $sta-link; }
 .cv-abs { font-size: .85rem; }
 .article-style .cv-abs, .cv-abs { margin-bottom: 0; }
-.cv-abs > summary { cursor: pointer; color: #2962ff; }
+.cv-abs > summary { cursor: pointer; color: $sta-link; }
 
 .cv-logos img { max-height: 90px !important; width: auto; }
 
-.dark .cv-when, .dark .cv-more > summary, .dark .cv-abs > summary { color: #8fb0ff; }
+.dark .cv-when, .dark .cv-more > summary, .dark .cv-abs > summary { color: $sta-dark-link; }
 
 @media (max-width: 575px) { .cv-row { grid-template-columns: 1fr; } }
