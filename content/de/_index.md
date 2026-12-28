@@ -37,13 +37,14 @@ sections:
             * Forschung im Bereich Mathematikdidaktik und KI-Bildung
             * Beirat der Ditact
             * Leitung Schüler:innenprogramm CAMMP Salzburg
-            * Mitglied der Ethikkommission, des Fachbereichsrats und des Fakultätsrats
-        - title: PostDoc und Nachwuchsgruppenleiterin
+            * Mitglied des Fachbereichsrats Mathematik
+            * Ersatzmitglied im Ethikrat und im Fakultätsrat
+        - title: Postdoktorandin und Teamleitung
           company: Karlsruher Institut für Technologie
           company_url: 'https://www.kit.edu/'
           company_logo: Logo_KIT
           location: Karlsruhe, Deutschland
-          date_start: '2022-02-24'
+          date_start: '2022-03-01'
           date_end: '2023-10-31'
           description: |2-
             Tätigkeiten beinhalten:
@@ -72,20 +73,20 @@ sections:
           company_url: https://www.einhard-gymnasium.de/
           location: Aachen, Deutschland
           date_start: '2017-02-01'
-          date_end: '2017-09-30'
+          date_end: '2017-07-31'
         - title: Auslandssemester
           company: Universidad Nacional Autónoma de México
           company_url: 'https://www.unam.mx/'
           # company_logo: Escudo-UNAM-escalable
           location: Mexico City
           date_start: '2016-08-01'
-          date_end: '2017-01-30'
+          date_end: '2016-12-31'
         - title: Praktikum am Colegio Humboldt
           company: Colegio Humboldt 
           company_url: https://www.humboldt.ed.cr/?lang=de
           location: San José, Costa Rica
-          date_start: '2014-09-01'
-          date_end: '2014-10-15'
+          date_start: '2015-09-01'
+          date_end: '2015-10-15'
         - title: Praktikum an der 4. Aachener Gesamtschule
           company: Vierte Aachener Gesamtschule
           company_url: https://www.aachener-gesamt.schule/
@@ -175,6 +176,131 @@ sections:
     design:
       columns: '2'
       view: compact
+  - block: markdown
+    id: service
+    content:
+      title: "Wissen&shy;schaftliches Engagement"
+      subtitle: Rollen, Tagungen, Herausgeberschaften und Gutachten
+      text: |
+        <h2>Rollen und Gremien</h2>
+        <div class="cv-row">
+          <div class="cv-when">Seit 2026</div>
+          <ul class="cv-list">
+            <li>
+              <span class="cv-title">Co-Leader der Thematic Working Group on Probability and Statistics Education</span>
+              <span class="cv-meta">CERME</span>
+            </li>
+            <li>
+              <span class="cv-title">Mitglied des wissenschaftlichen Beirats</span>
+              <span class="cv-meta">Projekt „Die Zukunft des MINT-Lernens KI“, Deutsche Telekom Stiftung</span>
+            </li>
+          </ul>
+        </div>
+        <div class="cv-row">
+          <div class="cv-when">Seit 2025</div>
+          <ul class="cv-list">
+            <li>
+              <span class="cv-title">Mitglied des Planungskomitees</span>
+              <span class="cv-meta"><a href="https://www.nationalacademies.org/projects/PGA-NETWORKS-25-02">International Practices in K-12 Mathematics Education</a>, U.S. National Academies of Sciences, Engineering, and Medicine</span>
+            </li>
+            <li>
+              <span class="cv-title">Leitung der Forschungswabe <a href="https://www.plus.ac.at/soe/forschung/ai-und-data-literacy-in-schule-und-hochschule/">„Förderung von AI und Data Literacy in Schule und Hochschule“</a></span>
+              <span class="cv-meta">School of Education, Universität Salzburg (mit A. Bathke)</span>
+            </li>
+          </ul>
+        </div>
+        <h2>Tagungsorganisation</h2>
+        <div class="cv-row">
+          <div class="cv-when">2027</div>
+          <ul class="cv-list">
+            <li>
+              <span class="cv-title"><a href="https://aideasymposium.github.io/">2nd Symposium on Integrating AI and Data Science into Education Across Disciplines (AIDEA)</a></span>
+              <span class="cv-meta">Co-Chair, KTH Stockholm, Februar 2027</span>
+            </li>
+          </ul>
+        </div>
+        <div class="cv-row">
+          <div class="cv-when">2026</div>
+          <ul class="cv-list">
+            <li>
+              <span class="cv-title">Minisymposium „Data Science Education im Mathematikunterricht: Wege und Perspektiven“</span>
+              <span class="cv-meta">GDM-Jahrestagung (mit K. Binder und D. Frischemeier)</span>
+            </li>
+            <li>
+              <span class="cv-title">Sektion „Modern Teaching and Didactics“</span>
+              <span class="cv-meta">GAMM-Jahrestagung (mit M. Frank)</span>
+            </li>
+          </ul>
+        </div>
+        <div class="cv-row">
+          <div class="cv-when">2025</div>
+          <ul class="cv-list">
+            <li>
+              <span class="cv-title">Minisymposium „Verankerung von Data Science im Unterricht: Wege und Perspektiven“</span>
+              <span class="cv-meta">GDM-Jahrestagung, Saarbrücken (mit D. Frischemeier und S. Podworny)</span>
+            </li>
+            <li>
+              <span class="cv-title"><a href="https://aidea2025.github.io/">Symposium on Integrating AI and Data Science into School Education Across Disciplines (AIDEA)</a></span>
+              <span class="cv-meta">Initiierung und Ausrichtung, Salzburg (mit S. Podworny)</span>
+            </li>
+          </ul>
+        </div>
+        <div class="cv-row">
+          <div class="cv-when">2023</div>
+          <ul class="cv-list">
+            <li>
+              <span class="cv-title">Workshop on the Implementation of Advanced Mathematics in Teaching (IAMIT)</span>
+              <span class="cv-meta">Karlsruhe (mit M. Bracke und L. R. Siero Gonzalez)</span>
+            </li>
+          </ul>
+        </div>
+        <h2>Herausgeberschaften</h2>
+        <div class="cv-row">
+          <div class="cv-when">Seit 2026</div>
+          <ul class="cv-list">
+            <li>
+              <span class="cv-title">Mathematik im Unterricht</span>
+              <span class="cv-meta">Reihe, Universität Salzburg</span>
+            </li>
+          </ul>
+        </div>
+        <div class="cv-row">
+          <div class="cv-when">2025</div>
+          <ul class="cv-list">
+            <li>
+              <span class="cv-title">Proceedings of the 1st Symposium on Integrating AI and Data Science into School Education Across Disciplines</span>
+              <span class="cv-meta">Mit S. Podworny</span>
+            </li>
+          </ul>
+        </div>
+        <div class="cv-row">
+          <div class="cv-when">2024</div>
+          <ul class="cv-list">
+            <li>
+              <span class="cv-title">mathematik lehren, Heft 244</span>
+              <span class="cv-meta">Themenschwerpunkt KI (mit R. Biehler)</span>
+            </li>
+          </ul>
+        </div>
+        <h2>Gutachtertätigkeiten</h2>
+        <div class="cv-row">
+          <div class="cv-when">Zeitschriften</div>
+          <ul class="cv-list">
+            <li>
+              <span class="cv-title">Research in Mathematics Education · ZDM · The Mathematics Enthusiast · Mathematica Didactica</span>
+            </li>
+          </ul>
+        </div>
+        <div class="cv-row">
+          <div class="cv-when">Bücher</div>
+          <ul class="cv-list">
+            <li>
+              <span class="cv-title">ICME Books</span>
+            </li>
+          </ul>
+        </div>
+    design:
+      columns: '2'
   - block: markdown # https://wowchemy.com/blocks/markdown/
     id: teaching
     content:
@@ -334,32 +460,33 @@ sections:
                 <span class="cv-meta">Masterarbeit, Universität Salzburg · S. U.</span>
               </li>
               <li>
-                <span class="cv-title">Förderung von Epistemic Agency – Computational Essays in computergestützten mathematischen Modellierungswochen</span>
-                <span class="cv-meta">Masterarbeit, Universität Salzburg · T. L.</span>
-              </li>
-              <li>
-                <span class="cv-title">KI-Bildung im Mathematikunterricht – Entwicklung und Erprobung einer Unterrichtseinheit zur k-Nächste-Nachbarn-Klassifikation</span>
-                <span class="cv-meta">Masterarbeit, Universität Salzburg · M. P.</span>
-              </li>
-              <li>
                 <span class="cv-title">Angstfach Mathe – Ist Mathematikangst an Oberösterreichs Schulen ein reales Problem?</span>
                 <span class="cv-meta">Masterarbeit, Universität Salzburg · A. E.</span>
-              </li>
-              <li>
-                <span class="cv-title">Klassifizierungsprobleme und maschinelles Lernen in der Sekundarstufe I</span>
-                <span class="cv-meta">Masterarbeit, Universität Salzburg · L. Q.</span>
               </li>
             </ul>
           </div>
           <details class="cv-more">
-            <summary>Frühere Abschlussarbeiten (6)</summary>
+            <summary>Frühere Abschlussarbeiten (9)</summary>
+            <div class="cv-row">
+              <div class="cv-when">2024</div>
+              <ul class="cv-list">
+                <li>
+                  <span class="cv-title">KI-Bildung im Mathematikunterricht – Entwicklung und Erprobung einer Unterrichtseinheit zur k-Nächste-Nachbarn-Klassifikation</span>
+                  <span class="cv-meta">Masterarbeit, Universität Salzburg · M. P.</span>
+                </li>
+                <li>
+                  <span class="cv-title">Förderung von Epistemic Agency – Computational Essays in computergestützten mathematischen Modellierungswochen</span>
+                  <span class="cv-meta">Masterarbeit, Universität Salzburg · T. L.</span>
+                </li>
+                <li>
+                  <span class="cv-title">Klassifizierungsprobleme und maschinelles Lernen in der Sekundarstufe I</span>
+                  <span class="cv-meta">Masterarbeit, Universität Salzburg · L. Q.</span>
+                </li>
+              </ul>
+            </div>
             <div class="cv-row">
               <div class="cv-when">2023</div>
               <ul class="cv-list">
-                <li>
-                  <span class="cv-title">Optimierung von Windkraftwerken als Thema interdisziplinärer, computergestützter Modellierungsprojekte</span>
-                  <span class="cv-meta">Bachelorarbeit, KIT · S. D.</span>
-                </li>
                 <li>
                   <span class="cv-title">Empfehlungssysteme und KI – Entwicklung und Erprobung eines interdisziplinären Lernmoduls zum Thema KI in der Medienbranche</span>
                   <span class="cv-meta">Masterarbeit, KIT · R. M.</span>
@@ -369,6 +496,10 @@ sections:
             <div class="cv-row">
               <div class="cv-when">2022</div>
               <ul class="cv-list">
+                <li>
+                  <span class="cv-title">Optimierung von Windkraftwerken als Thema interdisziplinärer, computergestützter Modellierungsprojekte</span>
+                  <span class="cv-meta">Bachelorarbeit, KIT · S. D.</span>
+                </li>
                 <li>
                   <span class="cv-title">Aktivitätserkennung auf dem Smartphone – Entwicklung von Unterrichtsmaterial für computergestützte mathematische Modellierungsprojekte</span>
                   <span class="cv-meta">Masterarbeit, KIT. Ausgezeichnet durch den Lehramtspreis der Konferenz der mathematischen Fachbereiche (KMatHF), s. <a href="https://www.degruyter.com/document/doi/10.1515/dmvm-2024-0050/html">DMV-Bericht</a> · K. H.</span>
@@ -541,7 +672,7 @@ sections:
           </ul>
         </div>
         <div class="cv-row">
-          <div class="cv-when">Seit 2015</div>
+          <div class="cv-when">Seit 2014</div>
           <ul class="cv-list">
             <li>Organisation, Gestaltung und Betreuung zahlreicher mathematischer Modellierungstage für Schüler:innen (<a href="https://www.cammp.online/116.php">CAMMP day</a>, Aachen, Karlsruhe und Salzburg)</li>
           </ul>

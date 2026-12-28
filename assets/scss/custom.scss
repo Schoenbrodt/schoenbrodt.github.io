@@ -19,3 +19,9 @@ ul.cv-list > li:last-child { margin-bottom: 0; }
 .dark .cv-when, .dark .cv-more > summary, .dark .cv-abs > summary { color: $sta-dark-link; }
 
 @media (max-width: 575px) { .cv-row { grid-template-columns: 1fr; } }
+
+// Kopfzeile auf schmaleren Bildschirmen: Menüpunkte enger setzen
+@media (min-width: 992px) and (max-width: 1199px) {
+  #navbar-main .nav-link { font-size: 15px; padding-left: 6px !important; padding-right: 6px !important; }
+  #navbar-main .navbar-brand { font-size: 20px; margin-right: 8px; }
+}

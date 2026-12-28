@@ -22,6 +22,9 @@ main:
   - name: Publications
     url: '#publications'
     weight: 40
+  - name: Service
+    url: '#service'
+    weight: 55
   - name: Teaching
     url: '#teaching'
     weight: 60
