@@ -179,6 +179,11 @@ sections:
         subtitle: Courses and supervised students
         text: |
               <h2>University Teaching</h2>
+              <h3>Winter Semester 2026/27</h3>
+              <ul>
+              <li>Lecture with exercises <i>Introduction to didactics for mathematics</i>, Salzburg University</li>
+              <li><i>Didactics seminar</i>, Salzburg University</li>
+              </ul>
                <h3>Summer Semester 2025</h3>
               <ul>
               <li>Lecture <i>Introduction to didactics for mathematics I</i>,  Salzburg University</li>

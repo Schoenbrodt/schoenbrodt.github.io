@@ -182,6 +182,11 @@ sections:
         subtitle: Lehrveranstaltungen und betreute Abschlussarbeiten
         text: |
             <h2>Universitäre Lehre</h2>
+              <h3>WiSe 26/27</h3>
+              <ul>
+              <li>Übung mit Vorlesung <i>Einführung in die Mathematikdidaktik</i>, Universität Salzburg</li>
+              <li><i>Fachdidaktisches Seminar</i>, Universität Salzburg</li>
+              </ul>
               <h3>SoSe 25</h3>
               <ul>
               <li>Vorlesung <i>Einführung in die Mathematikdidaktik I</i>, Universität Salzburg</li>
