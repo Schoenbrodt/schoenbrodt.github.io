@@ -60,14 +60,6 @@ sections:
           date_start: '2019-05-01'
           date_end: '2022-02-23'
         # #  description: Taught electronic engineering and researched semiconductor physics.
-        - title: Exchange semester
-          company: Universidad Nacional Autónoma de México
-          company_url: 'https://www.unam.mx/'
-          # company_logo: org-x
-          location: Mexico City, Mexico
-          date_start: '2016-08-01'
-          date_end: '2016-12-31'
-        # #  description: Taught electronic engineering and researched semiconductor physics.
         - title: Research assistant
           company: RWTH Aachen University
           company_logo: RWTH_Logo_3
@@ -83,6 +75,13 @@ sections:
           location: Aachen, Germany
           date_start: '2017-02-01'
           date_end: '2017-07-31'
+        - title: Exchange semester
+          company: Universidad Nacional Autónoma de México
+          company_url: 'https://www.unam.mx/'
+          # company_logo: org-x
+          location: Mexico City, Mexico
+          date_start: '2016-08-01'
+          date_end: '2016-12-31'
         - title: Internship at Colegio Humboldt
           company: Colegio Humboldt
           company_url: https://www.humboldt.ed.cr/?lang=de
