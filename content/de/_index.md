@@ -251,6 +251,12 @@ sections:
       subtitle: Lehrkräftefortbildungen und Schulprojekte
       text: |
         <h2>Aus- und Fortbildung von Lehrkräften</h2>
+        <h3>2026</h3>
+        <ul>
+          <li><b>Bildung über KI und Data Science im Mathematikunterricht,</b> Workshop an der PH Oberösterreich, Linz, November 2026
+            <details><summary style="cursor: pointer;">Abstract</summary>Der Workshop liefert einen Einblick in die mathematischen Hintergründe von KI-Systemen und Möglichkeiten der Einbindung von KI als Thema in den Mathematikunterricht. Nach einer allgemeinen Einführung werden erprobte Lehr-Lern-Materialien für die Sek. I (ab Schulstufe 8) und II vorgestellt. In verschiedenen Praxisphasen werden die Materialien erkundet und Konzepte für die unterrichtliche Umsetzung erarbeitet.</details>
+          </li>
+        </ul>
         <h3>2025</h3> 
         <ul>
           <li><b>KI als Thema für den Mathematikunterricht</b>, Organisation des Lehrerfortbildungsprogramms am Tag des Mathe-Cups inkl. Vortrag, Salzburg, April 2025</li>

@@ -253,9 +253,22 @@ sections:
       subtitle: Teacher Trainings and School Projects
       text: |
               <h2>Teacher Training and Professional Development</h2>
+              <h3>2026</h3>
+              <ul>
+                <li><b>Education about AI and Data Science in Mathematics Teaching,</b> Workshop at the University of Education Upper Austria, Linz, Austria, November 2026
+                  <details><summary style="cursor: pointer;">Abstract</summary>The workshop offers insight into the mathematical foundations of AI systems and ways of including AI as a topic in mathematics teaching. After a general introduction, tested teaching and learning materials for lower secondary (from grade 8) and upper secondary level are presented. In several hands-on phases, participants explore the materials and develop concepts for using them in class.</details>
+                </li>
+              </ul>
+              <h3>2025</h3>
+              <ul>
+               <li><b>AI as a Topic for Mathematics Teaching,</b> Organization of the teacher training program at the Mathe-Cup day, including a talk, Salzburg, Austria, April 2025</li>
+               <li><b>Education about AI in Mathematics Teaching,</b> Two one-day teacher trainings at the invitation of the Deutschschweizerische Mathematikkommission (German-Swiss Mathematics Commission) and ETH, Zürich, Switzerland, March 2025</li>
+               <li><b>Using Mathematics to Build a General Understanding of Artificial Intelligence,</b> Talk at the Day of Mathematics for teachers in Swabia, University of Augsburg, Germany, March 2025</li>
+              </ul>
               <h3>2024</h3>
               <ul>
                <li><b>AI Education in  Mathematics Education,</b> Workshop on the 35th Swiss Day of Mathematics and Teaching 2024, Zürich, Switzerland, September 2024</li>
+               <li><b>AI as a Topic in Mathematics Teaching,</b> Workshop at the ISTRON Teachers Day 2024, Frankfurt, Germany, September 2024</li>
                <li><b>AI Education in  Mathematics Education,</b> Talk and Workshop on the Austrian Day of Mathematics Education 2024, Linz, Austria, September 2024</li>
                <li><b>Education with and about AI in the classroom,</b> Two Workshops on the Day of Digital Teaching, Salzburg, Austria, June 2024</li>
                <li><b>Opening the Blackbox - A commonly understandable insight into the fundamentals of AI for all subjects,</b> Workshop for teachers at BHAK /BHAS 1, Salzburg, May 2024</li>
