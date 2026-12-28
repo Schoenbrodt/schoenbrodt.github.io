@@ -3,6 +3,9 @@ title: 'AIDEA 2027: 2nd Symposium on Integrating AI and Data Science into Educat
 summary: 'Ich bin Co-Chair der AIDEA 2027 – 22. bis 26. Februar 2027 an der KTH Stockholm'
 date: 2026-12-28
 
+image:
+  caption: 'Bild: KI-generiert'
+
 authors:
   - admin
 
