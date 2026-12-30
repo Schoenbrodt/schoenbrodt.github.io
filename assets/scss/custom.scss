@@ -25,3 +25,17 @@ ul.cv-list > li:last-child { margin-bottom: 0; }
   #navbar-main .nav-link { font-size: 15px; padding-left: 6px !important; padding-right: 6px !important; }
   #navbar-main .navbar-brand { font-size: 20px; margin-right: 8px; }
 }
+
+// Frühere Stationen gehören optisch zum Abschnitt Erfahrung
+#experience { padding-bottom: 0; }
+#experience-more { padding-top: 0; background: $sta-home-section-even; }
+// Hintergrund danach weiter im Wechsel weiß/grau
+#experience-more ~ .home-section:nth-of-type(even) { background: $sta-home-section-odd; }
+#experience-more ~ .home-section:nth-of-type(odd) { background: $sta-home-section-even; }
+.dark #experience-more { background: $sta-dark-home-section-even; }
+.dark #experience-more ~ .home-section:nth-of-type(even) { background: $sta-dark-home-section-odd; }
+.dark #experience-more ~ .home-section:nth-of-type(odd) { background: $sta-dark-home-section-even; }
+@media (min-width: 992px) {
+  #experience-more .row > div { flex: 0 0 100%; max-width: 100%; padding-left: calc(33.333% + 91px); }
+}
+#experience-more .cv-more { margin-bottom: 0; }

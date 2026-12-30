@@ -31,14 +31,6 @@ sections:
           location: Salzburg, Österreich
           date_start: '2023-11-01'
           date_end: ''
-          description: |2-
-            Tätigkeiten beinhalten:
-            * Lehre im Lehramt Mathematik
-            * Forschung im Bereich Mathematikdidaktik und KI-Bildung
-            * Beirat der Ditact
-            * Leitung Schüler:innenprogramm CAMMP Salzburg
-            * Mitglied des Fachbereichsrats Mathematik
-            * Ersatzmitglied im Ethikrat und im Fakultätsrat
         - title: Postdoktorandin und Teamleitung
           company: Karlsruher Institut für Technologie
           company_url: 'https://www.kit.edu/'
@@ -46,11 +38,7 @@ sections:
           location: Karlsruhe, Deutschland
           date_start: '2022-03-01'
           date_end: '2023-10-31'
-          description: |2-
-            Tätigkeiten beinhalten:
-            * Leitung eines Teams aus Doktoranden und Lehrkräften
-            * Workshops zur mathematischen Modellierung für Schüler:innen
-            * Forschung im Bereich Mathematikdidaktik und KI-Bildung
+          description: Leitung eines Teams aus 3 Promovierenden und 1 Lehrkraft
           # description: Taught electronic engineering and researched semiconductor physics. 
           #* Forschung im Bereich Mathematikdidaktik und KI-Bildung
         - title: Wissenschaftliche Mitarbeiterin und Doktorandin
@@ -68,42 +56,61 @@ sections:
           location: Aachen, Deutschland
           date_start: '2018-05-01'
           date_end: '2019-04-30'
-        - title: Vertretungslehrkraft
-          company: Einhard Gymnasium Aachen
-          company_url: https://www.einhard-gymnasium.de/
-          location: Aachen, Deutschland
-          date_start: '2017-02-01'
-          date_end: '2017-07-31'
-        - title: Auslandssemester
-          company: Universidad Nacional Autónoma de México
-          company_url: 'https://www.unam.mx/'
-          # company_logo: Escudo-UNAM-escalable
-          location: Mexico City
-          date_start: '2016-08-01'
-          date_end: '2016-12-31'
-        - title: Praktikum am Colegio Humboldt
-          company: Colegio Humboldt 
-          company_url: https://www.humboldt.ed.cr/?lang=de
-          location: San José, Costa Rica
-          date_start: '2015-09-01'
-          date_end: '2015-10-15'
-        - title: Praktikum an der 4. Aachener Gesamtschule
-          company: Vierte Aachener Gesamtschule
-          company_url: https://www.aachener-gesamt.schule/
-          location: Aachen, Germany
-          date_start: '2014-04-01'
-          date_end: '2014-07-15'
-        - title: Praktikum an der Deutschen Schule Montevideo
-          company: Deutsche Schule Montevideo
-          company_url: https://www.dsm.edu.uy/de/
-          location: Montevideo, Uruguay
-          date_start: '2014-03-01'
-          date_end: '2014-04-01'
-         # description: |2-
-          #    Responsibilities include:
-              #* Analysing
-              #* Modelling
-              #* Deploying
+    design:
+      columns: '2'
+  - block: markdown
+    id: experience-more
+    content:
+      title: ""
+      text: |
+        <details class="cv-more">
+          <summary>Frühere Stationen (5)</summary>
+          <div class="cv-row">
+            <div class="cv-when">02–07/2017</div>
+            <ul class="cv-list">
+              <li>
+                <span class="cv-title">Vertretungslehrkraft</span>
+                <span class="cv-meta"><a href="https://www.einhard-gymnasium.de/">Einhard-Gymnasium Aachen</a></span>
+              </li>
+            </ul>
+          </div>
+          <div class="cv-row">
+            <div class="cv-when">08–12/2016</div>
+            <ul class="cv-list">
+              <li>
+                <span class="cv-title">Auslandssemester</span>
+                <span class="cv-meta"><a href="https://www.unam.mx/">Universidad Nacional Autónoma de México</a>, Mexiko-Stadt</span>
+              </li>
+            </ul>
+          </div>
+          <div class="cv-row">
+            <div class="cv-when">09–10/2015</div>
+            <ul class="cv-list">
+              <li>
+                <span class="cv-title">Schulpraktikum</span>
+                <span class="cv-meta"><a href="https://www.humboldt.ed.cr/?lang=de">Colegio Humboldt</a>, San José, Costa Rica</span>
+              </li>
+            </ul>
+          </div>
+          <div class="cv-row">
+            <div class="cv-when">04–07/2014</div>
+            <ul class="cv-list">
+              <li>
+                <span class="cv-title">Schulpraktikum</span>
+                <span class="cv-meta"><a href="https://www.aachener-gesamt.schule/">4. Aachener Gesamtschule</a>, Aachen</span>
+              </li>
+            </ul>
+          </div>
+          <div class="cv-row">
+            <div class="cv-when">03–04/2014</div>
+            <ul class="cv-list">
+              <li>
+                <span class="cv-title">Schulpraktikum</span>
+                <span class="cv-meta"><a href="https://www.dsm.edu.uy/de/">Deutsche Schule Montevideo</a>, Montevideo, Uruguay</span>
+              </li>
+            </ul>
+          </div>
+        </details>
     design:
       columns: '2'
   - block: collection
@@ -115,7 +122,7 @@ sections:
       # Page type to display. E.g. post, talk, publication...
       page_type: post
       # Choose how many pages you would like to display (0 = all pages)
-      count: 5
+      count: 3
       # Filter on criteria
       filters:
         author: ""
@@ -134,23 +141,7 @@ sections:
       view: compact # date-title-summary
       # Reduce spacing
       spacing:
-        padding: [0, 0, 0, 0]
-  - block: markdown
-    id: awards
-    content:
-      title: Preise, Aus­zeichnungen und Stipendien
-      text:   <ul> 
-              <li><b>Ideenwettbewerb im Rahmen der Civic Innovation Plattform des Bundesministeriums für Arbeit und Soziales,</b> Auszeichnung der Idee „KI-Lehrplattform“ in Kooperation der Initiative KI macht Schule und des KIT, 2023</li>
-              <li><b>Springer BestMasters,</b> Auszeichnung für eine herausragende Masterarbeit, 2018</li>
-              <li><b>Brigitte Gilles Preis der RWTH Aachen,</b>  Preis für die Förderung von Schülerinnen im MINT-Bereich im Rahmen des Schülerlabors CAMMP, 2018</li>
-              <li><b>Schöneborn Preis der RWTH Aachen,</b> Preis für den besten Abschluss im Bachelor Lehramt Chemie, 2016</li>
-              <li><b>Dean’s List der RWTH Aachen,</b> Auszeichnung für herausragende Studienleistungen (top 5% des  Jahrgangs), 2013–2018</li>
-              <li><b>Stipendium des Westfälischen Arbeitgeberverbands,</b> Förderung begabter Studierender in MINT-Fächern, 2013–2017 </li>
-              <li><b>Stipendium der Stiftung der deutschen Wirtschaft,</b> Förderung begabter Studierender basierend auf herausragenden Studienleistungen und extracurricularem Engagement, 2012–2018</li>
-              <li><b>Abiturpreise von DMV und GDCh</b> für herausragende Leistungen in Mathematik und Chemie, 2012</li> 
-              </ul>
-    design:
-      columns: '2'
+        padding: ['60px', '0', '60px', '0']
   - block: collection
     id: publications
     content:
@@ -206,6 +197,27 @@ sections:
             <li>
               <span class="cv-title">Leitung der Forschungswabe <a href="https://www.plus.ac.at/soe/forschung/ai-und-data-literacy-in-schule-und-hochschule/">„Förderung von AI und Data Literacy in Schule und Hochschule“</a></span>
               <span class="cv-meta">School of Education, Universität Salzburg (mit A. Bathke)</span>
+            </li>
+            <li>
+              <span class="cv-title">Ersatzmitglied im Ethikrat und im Fakultätsrat</span>
+              <span class="cv-meta">Universität Salzburg</span>
+            </li>
+          </ul>
+        </div>
+        <div class="cv-row">
+          <div class="cv-when">Seit 2024</div>
+          <ul class="cv-list">
+            <li>
+              <span class="cv-title">Leitung des Standorts <a href="https://www.cammp.online/">CAMMP</a> Salzburg</span>
+              <span class="cv-meta">Mathematische Modellierung für Schüler:innen, Universität Salzburg</span>
+            </li>
+            <li>
+              <span class="cv-title">Mitglied des Beirats der <a href="https://ditact.ac.at/">ditact</a></span>
+              <span class="cv-meta">IT-Kursprogramm von Frauen für Frauen, Salzburg</span>
+            </li>
+            <li>
+              <span class="cv-title">Mitglied des Fachbereichsrats Mathematik</span>
+              <span class="cv-meta">Universität Salzburg</span>
             </li>
           </ul>
         </div>
@@ -713,6 +725,21 @@ sections:
         <div class="cv-logos">
           <div style="display: flex; justify-content: center; gap: 30px; margin-bottom: 20px;"><a href="https://www.cammp.online/" style="width: 45%; text-align: center;"><img alt="CAMMP logo" src="/images/cammp.png" style="max-width: 100%; height: auto;"/></a><a href="https://ki-macht-schule.de/" style="width: 45%; text-align: center;"><img alt="KImS Logo" src="/images/kims2.svg" style="max-width: 90%; height: auto;"/></a></div>
         </div>
+    design:
+      columns: '2'
+  - block: markdown
+    id: awards
+    content:
+      title: Preise, Aus­zeichnungen und Stipendien
+      text:   <ul> 
+              <li><b>Ideenwettbewerb im Rahmen der Civic Innovation Plattform des Bundesministeriums für Arbeit und Soziales,</b> Auszeichnung der Idee „KI-Lehrplattform“ in Kooperation der Initiative KI macht Schule und des KIT, 2023</li>
+              <li><b>Springer BestMasters,</b> Auszeichnung für eine herausragende Masterarbeit, 2018</li>
+              <li><b>Brigitte Gilles Preis der RWTH Aachen,</b>  Preis für die Förderung von Schülerinnen im MINT-Bereich im Rahmen des Schülerlabors CAMMP, 2018</li>
+              <li><b>Schöneborn Preis der RWTH Aachen,</b> Preis für den besten Abschluss im Bachelor Lehramt Chemie, 2016</li>
+              <li><b>Dean’s List der RWTH Aachen,</b> Auszeichnung für herausragende Studienleistungen (top 5% des  Jahrgangs), 2013–2018</li>
+              <li><b>Stipendium des Westfälischen Arbeitgeberverbands,</b> Förderung begabter Studierender in MINT-Fächern, 2013–2017 </li>
+              <li><b>Stipendium der Stiftung der deutschen Wirtschaft,</b> Förderung begabter Studierender basierend auf herausragenden Studienleistungen und extracurricularem Engagement, 2012–2018</li>
+              </ul>
     design:
       columns: '2'
 ---

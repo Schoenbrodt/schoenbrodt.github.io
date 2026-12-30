@@ -31,14 +31,6 @@ sections:
           location: Salzburg, Austria
           date_start: '2023-11-01'
           date_end: ''
-          description: |2-
-              Activities include: 
-              * Teaching in mathematics teacher education
-              * Research in mathematics education and AI education
-              * Member of the advisory board of ditact
-              * Head of the CAMMP Salzburg student program
-              * Member of the Department Council of Mathematics
-              * Substitute member of the ethics committee and the Faculty Council
         - title: Postdoctoral researcher and team leader
           company: Karlsruhe Institute of Technology
           company_url: 'https://www.kit.edu/'
@@ -46,11 +38,7 @@ sections:
           location: Karlsruhe, Germany
           date_start: '2022-03-01'
           date_end: '2023-10-31'
-          description: |2-
-              Responsibilities included:
-              * Workshops on mathematical modeling for high-school students
-              * Research in the area of mathematics and AI education
-              * Leading a team of 3 PhD students and 1 teacher
+          description: Leading a team of 3 PhD students and 1 teacher
           # description: Taught electronic engineering and researched semiconductor physics.
         - title: Research assistant and doctoral student
           company: Karlsruhe Institute of Technology
@@ -69,37 +57,61 @@ sections:
           date_start: '2018-05-01'
           date_end: '2019-04-30'
           # description: Taught electronic engineering and researched semiconductor physics.
-        - title: Teacher
-          company: Einhard Gymnasium Aachen
-          company_url: https://www.einhard-gymnasium.de/
-          location: Aachen, Germany
-          date_start: '2017-02-01'
-          date_end: '2017-07-31'
-        - title: Exchange semester
-          company: Universidad Nacional Autónoma de México
-          company_url: 'https://www.unam.mx/'
-          # company_logo: org-x
-          location: Mexico City, Mexico
-          date_start: '2016-08-01'
-          date_end: '2016-12-31'
-        - title: Internship at Colegio Humboldt
-          company: Colegio Humboldt
-          company_url: https://www.humboldt.ed.cr/?lang=de
-          location: San José, Costa Rica
-          date_start: '2015-09-01'
-          date_end: '2015-10-15'
-        - title: Internship at the 4. Aachener Gesamtschule
-          company: Vierte Aachener Gesamtschule
-          company_url: https://www.aachener-gesamt.schule/
-          location: Aachen, Germany
-          date_start: '2014-04-01'
-          date_end: '2014-07-15'
-        - title: Internship at the German School Montevideo
-          company: Deutsche Schule Montevideo
-          company_url: https://www.dsm.edu.uy/de/
-          location: Montevideo, Uruguay
-          date_start: '2014-03-01'
-          date_end: '2014-04-01'
+    design:
+      columns: '2'
+  - block: markdown
+    id: experience-more
+    content:
+      title: ""
+      text: |
+        <details class="cv-more">
+          <summary>Earlier positions (5)</summary>
+          <div class="cv-row">
+            <div class="cv-when">02–07/2017</div>
+            <ul class="cv-list">
+              <li>
+                <span class="cv-title">Teacher</span>
+                <span class="cv-meta"><a href="https://www.einhard-gymnasium.de/">Einhard-Gymnasium Aachen</a>, Germany</span>
+              </li>
+            </ul>
+          </div>
+          <div class="cv-row">
+            <div class="cv-when">08–12/2016</div>
+            <ul class="cv-list">
+              <li>
+                <span class="cv-title">Exchange semester</span>
+                <span class="cv-meta"><a href="https://www.unam.mx/">Universidad Nacional Autónoma de México</a>, Mexico City</span>
+              </li>
+            </ul>
+          </div>
+          <div class="cv-row">
+            <div class="cv-when">09–10/2015</div>
+            <ul class="cv-list">
+              <li>
+                <span class="cv-title">School internship</span>
+                <span class="cv-meta"><a href="https://www.humboldt.ed.cr/?lang=de">Colegio Humboldt</a>, San José, Costa Rica</span>
+              </li>
+            </ul>
+          </div>
+          <div class="cv-row">
+            <div class="cv-when">04–07/2014</div>
+            <ul class="cv-list">
+              <li>
+                <span class="cv-title">School internship</span>
+                <span class="cv-meta"><a href="https://www.aachener-gesamt.schule/">4. Aachener Gesamtschule</a>, Aachen, Germany</span>
+              </li>
+            </ul>
+          </div>
+          <div class="cv-row">
+            <div class="cv-when">03–04/2014</div>
+            <ul class="cv-list">
+              <li>
+                <span class="cv-title">School internship</span>
+                <span class="cv-meta"><a href="https://www.dsm.edu.uy/de/">Deutsche Schule Montevideo</a>, Montevideo, Uruguay</span>
+              </li>
+            </ul>
+          </div>
+        </details>
     design:
       columns: '2'
   - block: collection
@@ -111,7 +123,7 @@ sections:
       # Page type to display. E.g. post, talk, publication...
       page_type: post
       # Choose how many pages you would like to display (0 = all pages)
-      count: 5
+      count: 3
       # Filter on criteria
       filters:
         author: ""
@@ -130,24 +142,7 @@ sections:
       view: compact # date-title-summary
       # Reduce spacing
       spacing:
-        padding: [0, 0, 0, 0]
-  - block: markdown
-    id: awards
-    content:
-      title: Awards and Scholarships
-      text:   
-            <ul>
-            <li><b>Idea contest within the framework of the Civic Innovation Platform of the Federal Ministry of Labour and Social Affairs,</b> Award for the  idea "AI Teaching Platform" in cooperation with  KI macht Schule  and KIT, 2023</li>
-            <li><b>Springer BestMasters,</b> Award for an outstanding master's thesis, 2018</li>
-            <li><b>Brigitte Gilles Prize of RWTH Aachen University,</b> Prize for promoting female students in the STEM field within the CAMMP student laboratory, 2018</li>
-            <li><b>Schöneborn Prize of RWTH Aachen University,</b> Prize for the best completion in Bachelor of Education in Chemistry, 2016</li>
-            <li><b>Dean’s List of RWTH Aachen University,</b> Award for outstanding academic achievements (top 5% of each year's cohort), 2013–2018</li>
-            <li><b>Westfälischer Arbeitgeberverband Scholarship,</b> Support for gifted students in STEM subjects, 2013–2017</li>
-            <li><b>Foundation of German Business Scholarship,</b> Support for gifted students based on exceptional academic performance and extracurricular engagement, 2012–2018</li>
-            <li><b>High-school awards from DMV and GDCh</b> for outstanding achievements in Mathematics and Chemistry, 2012</li>
-            </ul>
-    design:
-      columns: '2'
+        padding: ['60px', '0', '60px', '0']
   - block: collection
     id: publications
     content:
@@ -203,6 +198,27 @@ sections:
             <li>
               <span class="cv-title">Head of the research cluster <a href="https://www.plus.ac.at/soe/forschung/ai-und-data-literacy-in-schule-und-hochschule/">“AI and Data Literacy in Schools and Higher Education”</a></span>
               <span class="cv-meta">School of Education, Salzburg University (with A. Bathke)</span>
+            </li>
+            <li>
+              <span class="cv-title">Substitute member of the ethics committee and the Faculty Council</span>
+              <span class="cv-meta">Salzburg University</span>
+            </li>
+          </ul>
+        </div>
+        <div class="cv-row">
+          <div class="cv-when">Since 2024</div>
+          <ul class="cv-list">
+            <li>
+              <span class="cv-title">Head of <a href="https://www.cammp.online/">CAMMP</a> Salzburg</span>
+              <span class="cv-meta">Mathematical modeling for high-school students, Salzburg University</span>
+            </li>
+            <li>
+              <span class="cv-title">Member of the advisory board of <a href="https://ditact.ac.at/">ditact</a></span>
+              <span class="cv-meta">IT course program by women for women, Salzburg</span>
+            </li>
+            <li>
+              <span class="cv-title">Member of the Department Council of Mathematics</span>
+              <span class="cv-meta">Salzburg University</span>
             </li>
           </ul>
         </div>
@@ -807,6 +823,22 @@ sections:
     #    netlify:
           # Enable CAPTCHA challenge to reduce spam?
     #      captcha: false
+    design:
+      columns: '2'
+  - block: markdown
+    id: awards
+    content:
+      title: Awards and Scholarships
+      text:   
+            <ul>
+            <li><b>Idea contest within the framework of the Civic Innovation Platform of the Federal Ministry of Labour and Social Affairs,</b> Award for the  idea "AI Teaching Platform" in cooperation with  KI macht Schule  and KIT, 2023</li>
+            <li><b>Springer BestMasters,</b> Award for an outstanding master's thesis, 2018</li>
+            <li><b>Brigitte Gilles Prize of RWTH Aachen University,</b> Prize for promoting female students in the STEM field within the CAMMP student laboratory, 2018</li>
+            <li><b>Schöneborn Prize of RWTH Aachen University,</b> Prize for the best completion in Bachelor of Education in Chemistry, 2016</li>
+            <li><b>Dean’s List of RWTH Aachen University,</b> Award for outstanding academic achievements (top 5% of each year's cohort), 2013–2018</li>
+            <li><b>Westfälischer Arbeitgeberverband Scholarship,</b> Support for gifted students in STEM subjects, 2013–2017</li>
+            <li><b>Foundation of German Business Scholarship,</b> Support for gifted students based on exceptional academic performance and extracurricular engagement, 2012–2018</li>
+            </ul>
     design:
       columns: '2'
 ---
